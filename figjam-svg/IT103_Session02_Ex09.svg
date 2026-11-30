@@ -1,0 +1,111 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1560" height="980" viewBox="0 0 1560 980">
+  <defs>
+    <pattern id="dotgrid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.2" fill="#CBD5E1"/>
+    </pattern>
+    <marker id="arrow" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto">
+      <polygon points="0 0, 10 4, 0 8" fill="#EF4444"/>
+    </marker>
+  </defs>
+  <rect width="1560" height="980" fill="#F1F5F9"/>
+  <rect width="1560" height="980" fill="url(#dotgrid)"/>
+  <rect x="24" y="16" width="1512" height="56" rx="10" fill="#0F172A"/>
+  <text x="44" y="41" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="18" font-weight="bold" fill="#FFFFFF">[Tên Lớp]_IT103_Session02_Ex09</text>
+  <text x="44" y="61" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="12.5" fill="#CBD5E1">Bài 2.9: Danh sách Lưới 4 cột, Trạng thái Selected đa tín hiệu &amp; F-Pattern</text>
+  <rect x="24" y="82" width="710.0" height="26" rx="6" fill="#1E293B"/>
+  <text x="38" y="100" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="12.5" font-weight="bold" fill="#FFFFFF" text-anchor="start">Section: Design (Danh sách 3 loại xe trên Lưới 4 cột &amp; Danh sách ứng dụng riêng)</text>
+  <rect x="24" y="112" width="830" height="844" rx="12" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.6"/>
+  <text x="231.5" y="130" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="bold" fill="#1E293B" text-anchor="middle">Bước 2: Chọn loại xe 375×812 (4 cột: 2-1-1)</text>
+  <rect x="44" y="140" width="375" height="812" rx="16" fill="#F8FAFC" stroke="#0F172A" stroke-width="2"/>
+  <rect x="60.0" y="142" width="73.75" height="808" rx="0" fill="#F43F5E" fill-opacity="0.07"/>
+  <rect x="149.75" y="142" width="73.75" height="808" rx="0" fill="#F43F5E" fill-opacity="0.07"/>
+  <rect x="239.5" y="142" width="73.75" height="808" rx="0" fill="#F43F5E" fill-opacity="0.07"/>
+  <rect x="329.25" y="142" width="73.75" height="808" rx="0" fill="#F43F5E" fill-opacity="0.07"/>
+  <text x="60" y="161" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="11" font-weight="bold" fill="#334155" text-anchor="start">09:41</text>
+  <text x="403" y="161" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="10.5" font-weight="bold" fill="#334155" text-anchor="end">5G • 100%</text>
+  <text x="419" y="966" font-family="'JetBrains Mono', 'Roboto Mono', Consolas, 'Courier New', monospace" font-size="10.5" font-weight="bold" fill="#475569" text-anchor="end">375 × 812 px</text>
+  <text x="60" y="200" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="16" font-weight="bold" fill="#0F172A" text-anchor="start">Chọn phương tiện (Cuốc 4 km • Mưa x1.2)</text>
+  <text x="60" y="228" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="11" font-weight="bold" fill="#64748B" text-anchor="start">Loại xe (Cột 1–2)</text>
+  <text x="240" y="228" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="11" font-weight="bold" fill="#64748B" text-anchor="start">Chờ (C3)</text>
+  <text x="403" y="228" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="11" font-weight="bold" fill="#64748B" text-anchor="end">Giá (C4)</text>
+  <rect x="60" y="244" width="343" height="56" rx="10" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.0"/>
+  <text x="72" y="278" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="15.5" font-weight="bold" fill="#0F172A" text-anchor="start">Bike</text>
+  <text x="244" y="277" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="normal" fill="#475569" text-anchor="start">3 phút</text>
+  <text x="393" y="278" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="16" font-weight="bold" fill="#0F172A" text-anchor="end">18.000đ</text>
+  <rect x="60" y="308" width="343" height="56" rx="10" fill="#F1F5F9" stroke="#0F172A" stroke-width="2.2"/>
+  <text x="72" y="342" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="15.5" font-weight="bold" fill="#0F172A" text-anchor="start">✓ Car 4 chỗ (Đã chọn)</text>
+  <text x="244" y="341" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="normal" fill="#475569" text-anchor="start">5 phút</text>
+  <text x="393" y="342" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="16" font-weight="bold" fill="#0F172A" text-anchor="end">25.200đ</text>
+  <rect x="60" y="372" width="343" height="56" rx="10" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.0"/>
+  <text x="72" y="406" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="15.5" font-weight="bold" fill="#0F172A" text-anchor="start">Car 7 chỗ</text>
+  <text x="244" y="405" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="normal" fill="#475569" text-anchor="start">7 phút</text>
+  <text x="393" y="406" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="16" font-weight="bold" fill="#0F172A" text-anchor="end">31.200đ</text>
+  <rect x="60" y="440" width="268.0" height="20" rx="4" fill="#F1F5F9" stroke="#94A3B8" stroke-width="1"/>
+  <text x="68" y="454" font-family="'JetBrains Mono', 'Roboto Mono', Consolas, 'Courier New', monospace" font-size="10" font-weight="bold" fill="#0F172A" text-anchor="start">3 hàng × 56px + 2 khoảng 8px = cao 184px</text>
+  <rect x="60" y="872" width="343" height="48" rx="10" fill="#10B981"/>
+  <text x="231.5" y="902" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="16" font-weight="bold" fill="#0F172A" text-anchor="middle">Đặt xe • Car 4 chỗ (25.200đ)</text>
+  <rect x="60" y="848" width="368.8" height="20" rx="4" fill="#F1F5F9" stroke="#94A3B8" stroke-width="1"/>
+  <text x="68" y="862" font-family="'JetBrains Mono', 'Roboto Mono', Consolas, 'Courier New', monospace" font-size="10" font-weight="bold" fill="#0F172A" text-anchor="start">Rộng 4 cột = 343px • Cao 48px • #0F172A/#10B981 (7,04:1)</text>
+  <text x="643.5" y="130" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="bold" fill="#1E293B" text-anchor="middle">Bước 4: Chọn gói giao đồ ăn ShopeeFood (Lưới 4 cột)</text>
+  <rect x="456" y="140" width="375" height="812" rx="16" fill="#F8FAFC" stroke="#0F172A" stroke-width="2"/>
+  <rect x="472.0" y="142" width="73.75" height="808" rx="0" fill="#F43F5E" fill-opacity="0.07"/>
+  <rect x="561.75" y="142" width="73.75" height="808" rx="0" fill="#F43F5E" fill-opacity="0.07"/>
+  <rect x="651.5" y="142" width="73.75" height="808" rx="0" fill="#F43F5E" fill-opacity="0.07"/>
+  <rect x="741.25" y="142" width="73.75" height="808" rx="0" fill="#F43F5E" fill-opacity="0.07"/>
+  <text x="472" y="161" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="11" font-weight="bold" fill="#334155" text-anchor="start">09:41</text>
+  <text x="815" y="161" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="10.5" font-weight="bold" fill="#334155" text-anchor="end">5G • 100%</text>
+  <text x="831" y="966" font-family="'JetBrains Mono', 'Roboto Mono', Consolas, 'Courier New', monospace" font-size="10.5" font-weight="bold" fill="#475569" text-anchor="end">375 × 812 px</text>
+  <text x="472" y="200" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="15" font-weight="bold" fill="#0F172A" text-anchor="start">Chọn hình thức giao hàng (Cao 184px)</text>
+  <rect x="472" y="236" width="343" height="56" rx="10" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1"/>
+  <text x="484" y="270" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="14.5" font-weight="bold" fill="#0F172A" text-anchor="start">Giao Tiết kiệm</text>
+  <text x="656" y="269" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="normal" fill="#475569" text-anchor="start">35 phút</text>
+  <text x="805" y="270" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="15.5" font-weight="bold" fill="#0F172A" text-anchor="end">12.000đ</text>
+  <rect x="472" y="300" width="343" height="56" rx="10" fill="#F1F5F9" stroke="#0F172A" stroke-width="2"/>
+  <text x="484" y="334" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="14.5" font-weight="bold" fill="#0F172A" text-anchor="start">✓ Giao Nhanh (Đã chọn)</text>
+  <text x="656" y="333" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="normal" fill="#475569" text-anchor="start">20 phút</text>
+  <text x="805" y="334" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="15.5" font-weight="bold" fill="#0F172A" text-anchor="end">16.000đ</text>
+  <rect x="472" y="364" width="343" height="56" rx="10" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1"/>
+  <text x="484" y="398" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="14.5" font-weight="bold" fill="#0F172A" text-anchor="start">Giao Hỏa tốc</text>
+  <text x="656" y="397" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="normal" fill="#475569" text-anchor="start">12 phút</text>
+  <text x="805" y="398" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="15.5" font-weight="bold" fill="#0F172A" text-anchor="end">24.000đ</text>
+  <rect x="472" y="434" width="274.3" height="20" rx="4" fill="#F1F5F9" stroke="#94A3B8" stroke-width="1"/>
+  <text x="480" y="448" font-family="'JetBrains Mono', 'Roboto Mono', Consolas, 'Courier New', monospace" font-size="10" font-weight="bold" fill="#0F172A" text-anchor="start">Tổng chiều cao 3 hàng: 3×56 + 2×8 = 184px</text>
+  <rect x="878" y="82" width="625.0" height="26" rx="6" fill="#1E293B"/>
+  <text x="892" y="100" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="12.5" font-weight="bold" fill="#FFFFFF" text-anchor="start">Section: Report (Phép tính số đo cột, 4 nguyên lý phân cấp &amp; Ứng dụng)</text>
+  <rect x="878" y="112" width="658" height="844" rx="12" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.6"/>
+  <rect x="896" y="136" width="622" height="162" rx="8" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.2"/>
+  <rect x="896" y="136" width="5" height="162" rx="2" fill="#0F172A"/>
+  <text x="912" y="160" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="bold" fill="#0F172A" text-anchor="start">Bước 1: Phép tính số đo lưới và danh sách (Khung 375 × 812)</text>
+  <text x="912" y="181" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#1E293B" text-anchor="start">• Vùng nội dung: 375 - 2 × 16 = 343px.</text>
+  <text x="912" y="199" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#1E293B" text-anchor="start">• Bề rộng 1 cột: (343 - 3 × 16) ÷ 4 = 295 ÷ 4 = 73,75px,</text>
+  <text x="912" y="217" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#1E293B" text-anchor="start">• Bề rộng ô tên xe (2 cột + 1 rãnh): 2 × 73,75 + 16 = 163,5px,</text>
+  <text x="912" y="235" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#1E293B" text-anchor="start">• Bề rộng nút Đặt xe (4 cột): 4 × 73,75 + 3 × 16 = 343px.</text>
+  <text x="912" y="253" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#1E293B" text-anchor="start">• Tổng chiều cao 3 hàng xe (3 hàng 56px + 2 khoảng cách 8px): 3 × 56</text>
+  <text x="912" y="271" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#1E293B" text-anchor="start">   + 2 × 8 = 168 + 16 = 184px.</text>
+  <rect x="896" y="310" width="622" height="288" rx="8" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.2"/>
+  <rect x="896" y="310" width="5" height="288" rx="2" fill="#0F172A"/>
+  <text x="912" y="334" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="bold" fill="#0F172A" text-anchor="start">Bước 3: Áp dụng 4 nguyên lý phân cấp thị giác &amp; Trật tự F-Pattern (5 dòng)</text>
+  <text x="912" y="355" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#1E293B" text-anchor="start">1. Kích thước: Tên xe (16px SemiBold) và Giá cước (16px Bold) lớn</text>
+  <text x="912" y="373" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#1E293B" text-anchor="start">   hơn thời gian chờ (12px Regular); nút Đặt xe cao 48px trải trọn 4</text>
+  <text x="912" y="391" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#1E293B" text-anchor="start">   cột (343px).</text>
+  <text x="912" y="409" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#1E293B" text-anchor="start">2. Độ tương phản: Duy nhất nút Đặt xe dùng màu nhấn #10B981 chữ</text>
+  <text x="912" y="427" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#1E293B" text-anchor="start">   #0F172A (7,04:1); hàng &#x27;Car 4 chỗ&#x27; đang chọn có viền đậm 2px #0F172A</text>
+  <text x="912" y="445" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#1E293B" text-anchor="start">   kèm dấu &#x27;✓ Đã chọn&#x27;.</text>
+  <text x="912" y="463" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#1E293B" text-anchor="start">3. Khoảng trắng: Giữa các hàng cách đều 8px, rãnh giữa các cột 16px</text>
+  <text x="912" y="481" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#1E293B" text-anchor="start">   và khoảng trống lớn tách danh sách khỏi nút Đặt xe dưới đáy.</text>
+  <text x="912" y="499" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#1E293B" text-anchor="start">4. Vị trí: Giá cước khóa cố định ở Cột 4 bên phải để so sánh dọc;</text>
+  <text x="912" y="517" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#1E293B" text-anchor="start">   nút Đặt xe đặt cố định ở đáy màn hình trong vùng ngón cái.</text>
+  <text x="912" y="535" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#1E293B" text-anchor="start">5. Trật tự quét F-Pattern: (1) Quét ngang hàng đầu (Bike) -&gt; (2)</text>
+  <text x="912" y="553" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#1E293B" text-anchor="start">   Trượt dọc mép trái qua Car 4 chỗ, Car 7 chỗ -&gt; (3) Dò dọc cột giá</text>
+  <text x="912" y="571" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#1E293B" text-anchor="start">   bên phải -&gt; (4) Chốt tại nút Đặt xe dưới đáy.</text>
+  <rect x="896" y="610" width="622" height="180" rx="8" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.2"/>
+  <rect x="896" y="610" width="5" height="180" rx="2" fill="#0F172A"/>
+  <text x="912" y="634" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="bold" fill="#0F172A" text-anchor="start">Bước 4: Thử với danh sách gói giao hàng ShopeeFood &amp; 2 dòng ghi nhận</text>
+  <text x="912" y="655" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#1E293B" text-anchor="start">• 3 hàng giao hàng (Tiết kiệm, Nhanh, Hỏa tốc): cao 56px, cách nhau</text>
+  <text x="912" y="673" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#1E293B" text-anchor="start">   8px -&gt; Tổng chiều cao = 184px (Cột 1–2 tên gói, Cột 3 phút giao, Cột</text>
+  <text x="912" y="691" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#1E293B" text-anchor="start">   4 phí ship).</text>
+  <text x="912" y="709" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#1E293B" text-anchor="start">• Mình đã áp dụng ở đâu (1): Căn thẳng thời gian chờ ở Cột 3 và phí</text>
+  <text x="912" y="727" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#1E293B" text-anchor="start">   ship ở Cột 4 trên màn hình chọn gói giao ShopeeFood.</text>
+  <text x="912" y="745" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#1E293B" text-anchor="start">• Mình đã áp dụng ở đâu (2): Thêm dấu &#x27;✓ Đã chọn&#x27; kèm khung viền đậm</text>
+  <text x="912" y="763" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#1E293B" text-anchor="start">   2px cho gói đang chọn thay vì chỉ tô viền màu mảnh khó nhận biết.</text>
+</svg>

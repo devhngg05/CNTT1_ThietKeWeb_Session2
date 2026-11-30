@@ -1,0 +1,127 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1620" height="1020" viewBox="0 0 1620 1020">
+  <defs>
+    <pattern id="dotgrid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.2" fill="#CBD5E1"/>
+    </pattern>
+    <marker id="arrow" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto">
+      <polygon points="0 0, 10 4, 0 8" fill="#EF4444"/>
+    </marker>
+  </defs>
+  <rect width="1620" height="1020" fill="#F1F5F9"/>
+  <rect width="1620" height="1020" fill="url(#dotgrid)"/>
+  <rect x="24" y="16" width="1572" height="56" rx="10" fill="#0F172A"/>
+  <text x="44" y="41" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="18" font-weight="bold" fill="#FFFFFF">[Tên Lớp]_IT103_Session02_Ex15</text>
+  <text x="44" y="61" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="12.5" fill="#CBD5E1">Bài 2.15: Thiết kế Hành động Khẩn cấp SOS, Chống bấm nhầm &amp; Tương phản Cảnh báo</text>
+  <rect x="24" y="82" width="786.5" height="26" rx="6" fill="#1E293B"/>
+  <text x="38" y="100" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="12.5" font-weight="bold" fill="#FFFFFF" text-anchor="start">Section: Design (Màn hình Chia sẻ &amp; SOS chuẩn Z-Pattern, Đo khoảng cách 24px &amp; App riêng)</text>
+  <rect x="24" y="112" width="840" height="884" rx="12" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.6"/>
+  <text x="229.5" y="132" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="bold" fill="#1E293B" text-anchor="middle">Bước 2 &amp; 3: Chia sẻ chuyến &amp; Nút SOS (375×812)</text>
+  <rect x="42" y="142" width="375" height="812" rx="16" fill="#F8FAFC" stroke="#0F172A" stroke-width="2"/>
+  <rect x="58.0" y="144" width="73.75" height="808" rx="0" fill="#F43F5E" fill-opacity="0.07"/>
+  <rect x="147.75" y="144" width="73.75" height="808" rx="0" fill="#F43F5E" fill-opacity="0.07"/>
+  <rect x="237.5" y="144" width="73.75" height="808" rx="0" fill="#F43F5E" fill-opacity="0.07"/>
+  <rect x="327.25" y="144" width="73.75" height="808" rx="0" fill="#F43F5E" fill-opacity="0.07"/>
+  <text x="58" y="163" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="11" font-weight="bold" fill="#334155" text-anchor="start">09:41</text>
+  <text x="401" y="163" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="10.5" font-weight="bold" fill="#334155" text-anchor="end">5G • 100%</text>
+  <text x="417" y="968" font-family="'JetBrains Mono', 'Roboto Mono', Consolas, 'Courier New', monospace" font-size="10.5" font-weight="bold" fill="#475569" text-anchor="end">375 × 812 px</text>
+  <rect x="58" y="190" width="164" height="216" rx="14" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.4"/>
+  <text x="70" y="218" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="bold" fill="#64748B" text-anchor="start">(1) Chuyến đi</text>
+  <text x="70" y="242" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="15" font-weight="bold" fill="#0F172A" text-anchor="start">12 Bồ Đề →</text>
+  <text x="70" y="264" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="15" font-weight="bold" fill="#0F172A" text-anchor="start">85 Hàng Nón</text>
+  <text x="70" y="294" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="12.5" font-weight="normal" fill="#334155" text-anchor="start">Tài xế: Trần Đình Khang</text>
+  <rect x="70" y="308" width="128" height="30" rx="6" fill="#F1F5F9" stroke="#94A3B8" stroke-width="1"/>
+  <text x="134" y="328" font-family="'JetBrains Mono', 'Roboto Mono', Consolas, 'Courier New', monospace" font-size="15" font-weight="bold" fill="#0F172A" text-anchor="middle">30K-108.01</text>
+  <text x="70" y="366" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="bold" fill="#0F172A" text-anchor="start">6 km • 30.000đ</text>
+  <text x="70" y="388" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="normal" fill="#475569" text-anchor="start">Còn 9 phút đến nơi</text>
+  <rect x="237.5" y="190" width="163.5" height="216" rx="14" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.4"/>
+  <text x="250" y="218" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="bold" fill="#64748B" text-anchor="start">(2) Đã nhận chia sẻ</text>
+  <rect x="250" y="238" width="138" height="56" rx="10" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="262" y="263" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="15" font-weight="bold" fill="#0F172A" text-anchor="start">✓ Mẹ</text>
+  <text x="262" y="282" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#475569" text-anchor="start">Đang xem lộ trình</text>
+  <rect x="250" y="306" width="138" height="56" rx="10" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="262" y="331" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="15" font-weight="bold" fill="#0F172A" text-anchor="start">✓ Chị Hạnh</text>
+  <text x="262" y="350" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#475569" text-anchor="start">Đang xem lộ trình</text>
+  <text x="250" y="386" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="11" font-weight="normal" fill="#64748B" text-anchor="start">Đúng 2 người thân</text>
+  <rect x="58" y="422" width="343" height="128" rx="12" fill="#E2E8F0"/>
+  <text x="229.5" y="492" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="12.5" font-weight="bold" fill="#334155" text-anchor="middle">Bản đồ hành trình trực tiếp (Còn 9 phút)</text>
+  <line x1="50" y1="548" x2="409" y2="548" stroke="#94A3B8" stroke-width="1" stroke-dasharray="4,4"/>
+  <text x="401" y="542" font-family="'JetBrains Mono', 'Roboto Mono', Consolas, 'Courier New', monospace" font-size="10" font-weight="normal" fill="#64748B" text-anchor="end">Mốc giữa màn y = 406px</text>
+  <rect x="58" y="706" width="343" height="48" rx="10" fill="#1D4ED8"/>
+  <text x="229.5" y="736" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="16" font-weight="bold" fill="#FFFFFF" text-anchor="middle">(3a) 🔗 Chia sẻ chuyến đi</text>
+  <rect x="58" y="770" width="163.5" height="48" rx="10" fill="#E2E8F0" stroke="#64748B" stroke-width="1.4"/>
+  <text x="139.75" y="800" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="15" font-weight="bold" fill="#0F172A" text-anchor="middle">(3b) ☎ Gọi tổng đài</text>
+  <rect x="237.5" y="842" width="163.5" height="56" rx="12" fill="#EF4444"/>
+  <text x="319.25" y="876" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="18" font-weight="bold" fill="#0F172A" text-anchor="middle">🚨 SOS</text>
+  <line x1="237.5" y1="818" x2="401" y2="818" stroke="#EF4444" stroke-width="1.2" stroke-dasharray="3,3"/>
+  <line x1="319" y1="818" x2="319" y2="842" stroke="#EF4444" stroke-width="2"/>
+  <rect x="58" y="858" width="343.59999999999997" height="20" rx="4" fill="#F1F5F9" stroke="#94A3B8" stroke-width="1"/>
+  <text x="66" y="872" font-family="'JetBrains Mono', 'Roboto Mono', Consolas, 'Courier New', monospace" font-size="10" font-weight="bold" fill="#0F172A" text-anchor="start">↕ Đo khoảng cách SOS tới nút gần nhất = 24px (≥16px)</text>
+  <rect x="456" y="142" width="386" height="380" rx="14" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+  <text x="474" y="174" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="12.5" font-weight="bold" fill="#0F172A" text-anchor="start">Bước 4: Tách nút Xóa tài khoản vĩnh viễn (Cách 24px)</text>
+  <rect x="474" y="198" width="350" height="84" rx="10" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="488" y="230" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="15" font-weight="bold" fill="#0F172A" text-anchor="start">Cài đặt bảo mật • Tài khoản Cloud</text>
+  <text x="488" y="256" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="normal" fill="#475569" text-anchor="start">Sao lưu gần nhất: Hôm nay 19:30</text>
+  <rect x="474" y="306" width="350" height="48" rx="10" fill="#1D4ED8"/>
+  <text x="649" y="336" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="15" font-weight="bold" fill="#FFFFFF" text-anchor="middle">Sao lưu dữ liệu ngay</text>
+  <line x1="649" y1="354" x2="649" y2="378" stroke="#EF4444" stroke-width="2"/>
+  <rect x="660" y="356" width="179.79999999999998" height="20" rx="4" fill="#F1F5F9" stroke="#94A3B8" stroke-width="1"/>
+  <text x="668" y="370" font-family="'JetBrains Mono', 'Roboto Mono', Consolas, 'Courier New', monospace" font-size="10" font-weight="bold" fill="#0F172A" text-anchor="start">Khoảng cách an toàn = 24px</text>
+  <rect x="474" y="378" width="350" height="48" rx="10" fill="#EF4444"/>
+  <text x="649" y="408" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="15" font-weight="bold" fill="#0F172A" text-anchor="middle">⚠ XÓA TÀI KHOẢN</text>
+  <rect x="474" y="438" width="318.4" height="20" rx="4" fill="#F1F5F9" stroke="#94A3B8" stroke-width="1"/>
+  <text x="482" y="452" font-family="'JetBrains Mono', 'Roboto Mono', Consolas, 'Courier New', monospace" font-size="10" font-weight="bold" fill="#0F172A" text-anchor="start">Cao 48px • #0F172A/#EF4444 = 4,74:1 (Đạt ≥4,5:1)</text>
+  <rect x="456" y="556" width="386" height="38" rx="6" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1"/>
+  <rect x="464" y="561" width="130" height="28" rx="4" fill="#1D4ED8" stroke="#94A3B8" stroke-width="1"/>
+  <text x="529" y="580" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="bold" fill="#FFFFFF" text-anchor="middle">Chia sẻ</text>
+  <text x="604" y="579" font-family="'JetBrains Mono', 'Roboto Mono', Consolas, 'Courier New', monospace" font-size="11" font-weight="normal" fill="#0F172A" text-anchor="start">Nút Chia sẻ: #FFFFFF / #1D4ED8</text>
+  <rect x="724" y="563" width="110" height="24" rx="5" fill="#DCFCE7"/>
+  <text x="779" y="579" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="11" font-weight="bold" fill="#166534" text-anchor="middle">6,70:1 (ĐẠT)</text>
+  <rect x="456" y="600" width="386" height="38" rx="6" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1"/>
+  <rect x="464" y="605" width="130" height="28" rx="4" fill="#E2E8F0" stroke="#94A3B8" stroke-width="1"/>
+  <text x="529" y="624" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="bold" fill="#0F172A" text-anchor="middle">Gọi tổng đài</text>
+  <text x="604" y="623" font-family="'JetBrains Mono', 'Roboto Mono', Consolas, 'Courier New', monospace" font-size="11" font-weight="normal" fill="#0F172A" text-anchor="start">Nút Tổng đài: #0F172A / #E2E8F0</text>
+  <rect x="724" y="607" width="110" height="24" rx="5" fill="#DCFCE7"/>
+  <text x="779" y="623" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="11" font-weight="bold" fill="#166534" text-anchor="middle">14,48:1 (ĐẠT)</text>
+  <rect x="456" y="644" width="386" height="38" rx="6" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1"/>
+  <rect x="464" y="649" width="130" height="28" rx="4" fill="#EF4444" stroke="#94A3B8" stroke-width="1"/>
+  <text x="529" y="668" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="bold" fill="#0F172A" text-anchor="middle">SOS</text>
+  <text x="604" y="667" font-family="'JetBrains Mono', 'Roboto Mono', Consolas, 'Courier New', monospace" font-size="11" font-weight="normal" fill="#0F172A" text-anchor="start">Nút khẩn SOS: #0F172A / #EF4444</text>
+  <rect x="724" y="651" width="110" height="24" rx="5" fill="#DCFCE7"/>
+  <text x="779" y="667" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="11" font-weight="bold" fill="#166534" text-anchor="middle">4,74:1 (ĐẠT)</text>
+  <rect x="888" y="82" width="701.5" height="26" rx="6" fill="#1E293B"/>
+  <text x="902" y="100" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="12.5" font-weight="bold" fill="#FFFFFF" text-anchor="start">Section: Report (Kiểm màu 3 nút, Cước 30.000đ, Khoảng cách SOS 24px &amp; Ứng dụng)</text>
+  <rect x="888" y="112" width="708" height="884" rx="12" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.6"/>
+  <rect x="906" y="136" width="672" height="216" rx="8" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.2"/>
+  <rect x="906" y="136" width="5" height="216" rx="2" fill="#0F172A"/>
+  <text x="922" y="160" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="bold" fill="#0F172A" text-anchor="start">Bước 1: Kiểm tra độ tương phản 3 nút bấm &amp; Tính cước chuyến mẫu</text>
+  <text x="922" y="181" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#1E293B" text-anchor="start">• Cước chuyến mẫu 6 km (trời khô): 12.000 + 4 × 4.500 = 12.000 + 18.000 =</text>
+  <text x="922" y="199" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#1E293B" text-anchor="start">   30.000đ (còn 9 phút).</text>
+  <text x="922" y="217" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#1E293B" text-anchor="start">1. Nút &#x27;Chia sẻ chuyến đi&#x27; (16px SemiBold): Chữ #FFFFFF trên nền xanh</text>
+  <text x="922" y="235" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#1E293B" text-anchor="start">   dương #1D4ED8 = 6,70:1 -&gt; ĐẠT (≥ 4,5:1).</text>
+  <text x="922" y="253" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#1E293B" text-anchor="start">2. Nút &#x27;Gọi tổng đài&#x27; (16px SemiBold): Chữ #0F172A trên nền xám sáng</text>
+  <text x="922" y="271" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#1E293B" text-anchor="start">   #E2E8F0 = 14,48:1 -&gt; ĐẠT (≥ 4,5:1).</text>
+  <text x="922" y="289" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#1E293B" text-anchor="start">3. Nút khẩn cấp &#x27;SOS&#x27; (in hoa đậm): Chữ đậm #0F172A trên nền đỏ #EF4444 =</text>
+  <text x="922" y="307" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#1E293B" text-anchor="start">   4,74:1 -&gt; ĐẠT (≥ 4,5:1; không dùng chữ trắng vì #FFFFFF/#EF4444 chỉ đạt</text>
+  <text x="922" y="325" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#1E293B" text-anchor="start">   3,76:1 sẽ bị trượt).</text>
+  <rect x="906" y="364" width="672" height="198" rx="8" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.2"/>
+  <rect x="906" y="364" width="5" height="198" rx="2" fill="#0F172A"/>
+  <text x="922" y="388" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="bold" fill="#0F172A" text-anchor="start">Bước 2 &amp; 3: Đối chiếu 5 ý Checklist &amp; Kết quả đo khoảng cách nút SOS</text>
+  <text x="922" y="409" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#1E293B" text-anchor="start">• Đủ 5 khối theo Z-Pattern: (1) Trên-trái: Lộ trình 12 Bồ Đề -&gt; 85 Hàng</text>
+  <text x="922" y="427" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#1E293B" text-anchor="start">   Nón, tài xế Trần Đình Khang, biển số 30K-108.01 (Roboto Mono 16px) -&gt; (2)</text>
+  <text x="922" y="445" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#1E293B" text-anchor="start">   Trên-phải: Đúng 2 người thân (Mẹ, Chị Hạnh) -&gt; (3) Dưới-trái: Cụm nút Chia</text>
+  <text x="922" y="463" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#1E293B" text-anchor="start">   sẻ &amp; Gọi tổng đài -&gt; (4) Dưới-phải cuối luồng: Nút SOS.</text>
+  <text x="922" y="481" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#1E293B" text-anchor="start">• Kết quả đo khoảng cách ở Bước 3: Nút SOS (cao 56px ≥ 48px, nằm ở y =</text>
+  <text x="922" y="499" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#1E293B" text-anchor="start">   700px thuộc nửa dưới y ≥ 406px) đặt cách nút gần nhất (&#x27;Gọi tổng đài&#x27;) một</text>
+  <text x="922" y="517" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#1E293B" text-anchor="start">   khoảng dọc 24px (và cách nút &#x27;Chia sẻ chuyến đi&#x27; 88px), vượt chuẩn an toàn</text>
+  <text x="922" y="535" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#1E293B" text-anchor="start">   tối thiểu 16px theo bội số của 8.</text>
+  <rect x="906" y="574" width="672" height="180" rx="8" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.2"/>
+  <rect x="906" y="574" width="5" height="180" rx="2" fill="#0F172A"/>
+  <text x="922" y="598" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="bold" fill="#0F172A" text-anchor="start">Bước 4: Thử trên màn hình Bảo mật tài khoản &amp; 2 dòng ghi nhận</text>
+  <text x="922" y="619" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#1E293B" text-anchor="start">• Nút nguy hiểm &#x27;XÓA TÀI KHOẢN&#x27;: cao 48px, đặt cách nút &#x27;Sao lưu dữ liệu</text>
+  <text x="922" y="637" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#1E293B" text-anchor="start">   ngay&#x27; đúng 24px, nền #EF4444 chữ #0F172A đạt 4,74:1 (≥ 4,5:1).</text>
+  <text x="922" y="655" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#1E293B" text-anchor="start">• Mình đã áp dụng ở đâu (1): Tách nút &#x27;Hủy dịch vụ / Xóa tài khoản&#x27; lùi</text>
+  <text x="922" y="673" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#1E293B" text-anchor="start">   xuống cách cụm nút lưu cài đặt 24px để tránh bấm nhầm khi cuộn trang bằng</text>
+  <text x="922" y="691" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#1E293B" text-anchor="start">   một tay.</text>
+  <text x="922" y="709" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#1E293B" text-anchor="start">• Mình đã áp dụng ở đâu (2): Chuyển chữ trên nền cảnh báo đỏ #EF4444 từ</text>
+  <text x="922" y="727" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#1E293B" text-anchor="start">   trắng sang đen đậm #0F172A để vượt mốc tương phản 4,5:1.</text>
+</svg>

@@ -1,0 +1,108 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1560" height="980" viewBox="0 0 1560 980">
+  <defs>
+    <pattern id="dotgrid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.2" fill="#CBD5E1"/>
+    </pattern>
+    <marker id="arrow" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto">
+      <polygon points="0 0, 10 4, 0 8" fill="#EF4444"/>
+    </marker>
+  </defs>
+  <rect width="1560" height="980" fill="#F1F5F9"/>
+  <rect width="1560" height="980" fill="url(#dotgrid)"/>
+  <rect x="24" y="16" width="1512" height="56" rx="10" fill="#0F172A"/>
+  <text x="44" y="41" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="18" font-weight="bold" fill="#FFFFFF">[Tên Lớp]_IT103_Session02_Ex12</text>
+  <text x="44" y="61" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="12.5" fill="#CBD5E1">Bài 2.12: Sticky Bottom Bar, Vùng thuận ngón cái (Thumb Zone) &amp; Điểm neo Z-Pattern</text>
+  <rect x="24" y="82" width="727.0" height="26" rx="6" fill="#1E293B"/>
+  <text x="38" y="100" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="12.5" font-weight="bold" fill="#FFFFFF" text-anchor="start">Section: Design (Màn hình Xác nhận 84.600đ theo Cách A &amp; Màn hình Z-Pattern riêng)</text>
+  <rect x="24" y="112" width="830" height="844" rx="12" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.6"/>
+  <text x="231.5" y="130" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="bold" fill="#1E293B" text-anchor="middle">Bước 3: Xác nhận chuyến 15 km — Cách A (Z-Pattern)</text>
+  <rect x="44" y="140" width="375" height="812" rx="16" fill="#F8FAFC" stroke="#0F172A" stroke-width="2"/>
+  <rect x="60.0" y="142" width="73.75" height="808" rx="0" fill="#F43F5E" fill-opacity="0.07"/>
+  <rect x="149.75" y="142" width="73.75" height="808" rx="0" fill="#F43F5E" fill-opacity="0.07"/>
+  <rect x="239.5" y="142" width="73.75" height="808" rx="0" fill="#F43F5E" fill-opacity="0.07"/>
+  <rect x="329.25" y="142" width="73.75" height="808" rx="0" fill="#F43F5E" fill-opacity="0.07"/>
+  <text x="60" y="161" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="11" font-weight="bold" fill="#334155" text-anchor="start">09:41</text>
+  <text x="403" y="161" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="10.5" font-weight="bold" fill="#334155" text-anchor="end">5G • 100%</text>
+  <text x="419" y="966" font-family="'JetBrains Mono', 'Roboto Mono', Consolas, 'Courier New', monospace" font-size="10.5" font-weight="bold" fill="#475569" text-anchor="end">375 × 812 px</text>
+  <rect x="60" y="188" width="343" height="128" rx="14" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.4"/>
+  <text x="72" y="220" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="16" font-weight="bold" fill="#0F172A" text-anchor="start">(1) Lộ trình: 15 km</text>
+  <text x="72" y="246" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="13.5" font-weight="normal" fill="#334155" text-anchor="start">85 Hàng Nón → Khu CNC Hòa Lạc...</text>
+  <rect x="260" y="200" width="132" height="28" rx="14" fill="#C2410C"/>
+  <text x="326" y="218" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="bold" fill="#FFFFFF" text-anchor="middle">(2) Cao điểm x1.2</text>
+  <text x="72" y="288" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="normal" fill="#64748B" text-anchor="start">Cước gốc: 70.500đ • Phụ phí cao điểm: +14.100đ</text>
+  <rect x="60" y="332" width="343" height="304" rx="12" fill="#E2E8F0"/>
+  <text x="231.5" y="488" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="bold" fill="#475569" text-anchor="middle">Khung bản đồ phẳng #E2E8F0</text>
+  <rect x="60" y="652" width="343" height="96" rx="12" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.3"/>
+  <text x="72" y="690" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="16" font-weight="bold" fill="#0F172A" text-anchor="start">Tài xế: Vũ Hoàng Long • 4.95 ★</text>
+  <text x="72" y="720" font-family="'JetBrains Mono', 'Roboto Mono', Consolas, 'Courier New', monospace" font-size="13.5" font-weight="normal" fill="#475569" text-anchor="start">Car 4 chỗ • Biển số: 30A-992.18</text>
+  <rect x="45" y="840" width="373" height="96" rx="0" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+  <text x="60" y="860" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="11" font-weight="bold" fill="#475569" text-anchor="start">(3) Tổng cộng (Cột 1–2: 163,5px)</text>
+  <text x="60" y="894" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="30" font-weight="bold" fill="#0F172A" text-anchor="start">84.600đ</text>
+  <rect x="239.5" y="854" width="163.5" height="48" rx="10" fill="#10B981"/>
+  <text x="321.25" y="884" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="15" font-weight="bold" fill="#0F172A" text-anchor="middle">Xác nhận đặt xe</text>
+  <rect x="204" y="908" width="255.4" height="20" rx="4" fill="#F1F5F9" stroke="#94A3B8" stroke-width="1"/>
+  <text x="212" y="922" font-family="'JetBrains Mono', 'Roboto Mono', Consolas, 'Courier New', monospace" font-size="10" font-weight="bold" fill="#0F172A" text-anchor="start">Nút bắt đầu tại x = 195,5px • cao 48px</text>
+  <text x="643.5" y="130" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="bold" fill="#1E293B" text-anchor="middle">Bước 4: Chốt đặt phòng Khách sạn (4 điểm neo Z)</text>
+  <rect x="456" y="140" width="375" height="812" rx="16" fill="#F8FAFC" stroke="#0F172A" stroke-width="2"/>
+  <rect x="472.0" y="142" width="73.75" height="808" rx="0" fill="#F43F5E" fill-opacity="0.07"/>
+  <rect x="561.75" y="142" width="73.75" height="808" rx="0" fill="#F43F5E" fill-opacity="0.07"/>
+  <rect x="651.5" y="142" width="73.75" height="808" rx="0" fill="#F43F5E" fill-opacity="0.07"/>
+  <rect x="741.25" y="142" width="73.75" height="808" rx="0" fill="#F43F5E" fill-opacity="0.07"/>
+  <text x="472" y="161" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="11" font-weight="bold" fill="#334155" text-anchor="start">09:41</text>
+  <text x="815" y="161" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="10.5" font-weight="bold" fill="#334155" text-anchor="end">5G • 100%</text>
+  <text x="831" y="966" font-family="'JetBrains Mono', 'Roboto Mono', Consolas, 'Courier New', monospace" font-size="10.5" font-weight="bold" fill="#475569" text-anchor="end">375 × 812 px</text>
+  <rect x="472" y="188" width="343" height="120" rx="12" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.4"/>
+  <text x="484" y="222" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="15" font-weight="bold" fill="#0F172A" text-anchor="start">(1) Trên-trái: Phòng Deluxe Đôi</text>
+  <text x="484" y="248" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="normal" fill="#475569" text-anchor="start">2 đêm (12/12 – 14/12) • Bao gồm ăn sáng</text>
+  <rect x="692" y="202" width="110" height="26" rx="13" fill="#1D4ED8"/>
+  <text x="747" y="219" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="bold" fill="#FFFFFF" text-anchor="middle">(2) Giảm 15%</text>
+  <rect x="457" y="840" width="373" height="96" rx="0" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+  <text x="472" y="862" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="11" font-weight="normal" fill="#475569" text-anchor="start">(3) Dưới-trái: Tổng trả</text>
+  <text x="472" y="896" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="26" font-weight="bold" fill="#0F172A" text-anchor="start">1.680.000đ</text>
+  <rect x="651.5" y="856" width="163.5" height="48" rx="10" fill="#10B981"/>
+  <text x="733.25" y="886" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="15" font-weight="bold" fill="#0F172A" text-anchor="middle">(4) Đặt phòng</text>
+  <rect x="878" y="82" width="676.0" height="26" rx="6" fill="#1E293B"/>
+  <text x="892" y="100" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="12.5" font-weight="bold" fill="#FFFFFF" text-anchor="start">Section: Report (Thumb Zone, Tọa độ x = 195,5px, Biện luận 3 câu &amp; Ứng dụng)</text>
+  <rect x="878" y="112" width="658" height="844" rx="12" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.6"/>
+  <rect x="896" y="136" width="622" height="288" rx="8" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.2"/>
+  <rect x="896" y="136" width="5" height="288" rx="2" fill="#0F172A"/>
+  <text x="912" y="160" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="bold" fill="#0F172A" text-anchor="start">Bước 1: Trả lời 3 câu hỏi phân tích lưới &amp; Z-Pattern</text>
+  <text x="912" y="181" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#1E293B" text-anchor="start">• Câu 1 (Sticky Bottom Bar &amp; Thumb Zone): Khi cầm điện thoại một</text>
+  <text x="912" y="199" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#1E293B" text-anchor="start">   tay, vùng đáy màn hình nằm trọn trong cung vươn tự nhiên của ngón</text>
+  <text x="912" y="217" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#1E293B" text-anchor="start">   cái (Natural Thumb Zone) nên bấm nhanh, chắc tay và không mỏi; ngoài</text>
+  <text x="912" y="235" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#1E293B" text-anchor="start">   ra thanh cố định ở đáy luôn neo tại một vị trí quen thuộc thay vì</text>
+  <text x="912" y="253" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#1E293B" text-anchor="start">   trôi nổi giữa màn hình dễ bị đẩy lệch khi nội dung dài.</text>
+  <text x="912" y="271" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#1E293B" text-anchor="start">• Câu 2 (Số đo Cách A trên khung 375px): Ô tổng tiền rộng 2 cột (Cột</text>
+  <text x="912" y="289" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#1E293B" text-anchor="start">   1–2) = 2 × 73,75 + 16 = 163,5px, Nút Xác nhận đặt xe bắt đầu ở Cột 3</text>
+  <text x="912" y="307" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#1E293B" text-anchor="start">   nên có tọa độ x = 16 (lề trái) + 163,5 (Cột 1–2) + 16 (rãnh giữa</text>
+  <text x="912" y="325" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#1E293B" text-anchor="start">   C2–C3) = 195,5px,</text>
+  <text x="912" y="343" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#1E293B" text-anchor="start">• Câu 3 (Điểm neo Z-Pattern): Theo thứ tự (1) trên-trái -&gt; (2)</text>
+  <text x="912" y="361" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#1E293B" text-anchor="start">   trên-phải -&gt; (3) dưới-trái -&gt; (4) dưới-phải, ô tổng tiền ở dưới-trái</text>
+  <text x="912" y="379" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#1E293B" text-anchor="start">   của Cách A là điểm neo thứ 3 (ngay sát trước điểm neo thứ 4 là nút</text>
+  <text x="912" y="397" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#1E293B" text-anchor="start">   bấm chính).</text>
+  <rect x="896" y="436" width="622" height="234" rx="8" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.2"/>
+  <rect x="896" y="436" width="5" height="234" rx="2" fill="#0F172A"/>
+  <text x="912" y="460" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="bold" fill="#0F172A" text-anchor="start">Bước 2: Chọn cách nào, vì sao (Đúng 3 câu)</text>
+  <text x="912" y="481" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#1E293B" text-anchor="start">1. Tôi chọn Cách A (đặt tổng tiền 84.600đ ở góc dưới-trái Cột 1–2 và</text>
+  <text x="912" y="499" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#1E293B" text-anchor="start">   nút Xác nhận đặt xe ở góc dưới-phải Cột 3–4 trên thanh Sticky Bottom</text>
+  <text x="912" y="517" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#1E293B" text-anchor="start">   Bar).</text>
+  <text x="912" y="535" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#1E293B" text-anchor="start">2. Bố cục này khớp hoàn hảo với hai điểm cuối của đường quét</text>
+  <text x="912" y="553" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#1E293B" text-anchor="start">   Z-Pattern giúp Mai kiểm tra lại con số 84.600đ ngay trước tích tắc</text>
+  <text x="912" y="571" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#1E293B" text-anchor="start">   ngón cái chạm nút xác nhận, không phải đảo mắt xa từ đỉnh xuống đáy</text>
+  <text x="912" y="589" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#1E293B" text-anchor="start">   như Cách B.</text>
+  <text x="912" y="607" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#1E293B" text-anchor="start">3. Bằng chứng ở Bước 1 cho thấy tổng tiền nằm đúng điểm neo thứ 3</text>
+  <text x="912" y="625" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#1E293B" text-anchor="start">   (rộng 163,5px) ngay sát cạnh nút chính bắt đầu tại x = 195,5px trong</text>
+  <text x="912" y="643" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#1E293B" text-anchor="start">   vùng thuận ngón cái nhất.</text>
+  <rect x="896" y="682" width="622" height="216" rx="8" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.2"/>
+  <rect x="896" y="682" width="5" height="216" rx="2" fill="#0F172A"/>
+  <text x="912" y="706" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="bold" fill="#0F172A" text-anchor="start">Bước 4: Thử trên màn hình Đặt phòng khách sạn &amp; 2 dòng ghi nhận</text>
+  <text x="912" y="727" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#1E293B" text-anchor="start">• 4 điểm neo Z-Pattern: (1) Trên-trái: Tên phòng Deluxe &amp; ngày nhận</text>
+  <text x="912" y="745" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#1E293B" text-anchor="start">   trả -&gt; (2) Trên-phải: Huy hiệu Giảm 15% -&gt; (3) Dưới-trái: Tổng tiền</text>
+  <text x="912" y="763" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#1E293B" text-anchor="start">   1.680.000đ -&gt; (4) Dưới-phải: Nút Đặt phòng (cao 48px).</text>
+  <text x="912" y="781" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#1E293B" text-anchor="start">• Mình đã áp dụng ở đâu (1): Chuyển tổng tiền thanh toán từ đầu trang</text>
+  <text x="912" y="799" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#1E293B" text-anchor="start">   xuống Sticky Bottom Bar (Cột 1–2) nằm cạnh trái nút &#x27;Đặt phòng&#x27; (Cột</text>
+  <text x="912" y="817" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#1E293B" text-anchor="start">   3–4) trên app du lịch.</text>
+  <text x="912" y="835" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#1E293B" text-anchor="start">• Mình đã áp dụng ở đâu (2): Cố định tọa độ x = 195,5px cho nút hành</text>
+  <text x="912" y="853" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#1E293B" text-anchor="start">   động chính bên phải để thao tác ngón cái tay phải nhanh và chính xác</text>
+  <text x="912" y="871" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#1E293B" text-anchor="start">   nhất.</text>
+</svg>

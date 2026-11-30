@@ -1,0 +1,119 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1620" height="1020" viewBox="0 0 1620 1020">
+  <defs>
+    <pattern id="dotgrid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.2" fill="#CBD5E1"/>
+    </pattern>
+    <marker id="arrow" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto">
+      <polygon points="0 0, 10 4, 0 8" fill="#EF4444"/>
+    </marker>
+  </defs>
+  <rect width="1620" height="1020" fill="#F1F5F9"/>
+  <rect width="1620" height="1020" fill="url(#dotgrid)"/>
+  <rect x="24" y="16" width="1572" height="56" rx="10" fill="#0F172A"/>
+  <text x="44" y="41" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="18" font-weight="bold" fill="#FFFFFF">[Tên Lớp]_IT103_Session02_Ex13</text>
+  <text x="44" y="61" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="12.5" fill="#CBD5E1">Bài 2.13: Thiết kế Màn hình Đặt xe chống tràn dòng (Edge-case Stress Test)</text>
+  <rect x="24" y="82" width="761.0" height="26" rx="6" fill="#1E293B"/>
+  <text x="38" y="100" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="12.5" font-weight="bold" fill="#FFFFFF" text-anchor="start">Section: Design (Bước 2: Màn hình chuẩn &amp; Bước 3: Kiểm thử địa chỉ dài 2 dòng + &#x27;...&#x27;)</text>
+  <rect x="24" y="112" width="840" height="884" rx="12" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.6"/>
+  <text x="229.5" y="132" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="bold" fill="#1E293B" text-anchor="middle">Bước 2: Màn hình Đặt xe chuẩn (F-Pattern)</text>
+  <rect x="42" y="142" width="375" height="812" rx="16" fill="#F8FAFC" stroke="#0F172A" stroke-width="2"/>
+  <rect x="58.0" y="144" width="73.75" height="808" rx="0" fill="#F43F5E" fill-opacity="0.07"/>
+  <rect x="147.75" y="144" width="73.75" height="808" rx="0" fill="#F43F5E" fill-opacity="0.07"/>
+  <rect x="237.5" y="144" width="73.75" height="808" rx="0" fill="#F43F5E" fill-opacity="0.07"/>
+  <rect x="327.25" y="144" width="73.75" height="808" rx="0" fill="#F43F5E" fill-opacity="0.07"/>
+  <text x="58" y="163" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="11" font-weight="bold" fill="#334155" text-anchor="start">09:41</text>
+  <text x="401" y="163" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="10.5" font-weight="bold" fill="#334155" text-anchor="end">5G • 100%</text>
+  <text x="417" y="968" font-family="'JetBrains Mono', 'Roboto Mono', Consolas, 'Courier New', monospace" font-size="10.5" font-weight="bold" fill="#475569" text-anchor="end">375 × 812 px</text>
+  <rect x="58" y="182" width="343" height="152" rx="12" fill="#E2E8F0"/>
+  <text x="229.5" y="264" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="16" font-weight="bold" fill="#475569" text-anchor="middle">Bản đồ</text>
+  <text x="58" y="366" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="24" font-weight="bold" fill="#0F172A" text-anchor="start">Đặt chuyến xe</text>
+  <rect x="237" y="348" width="160.9" height="20" rx="4" fill="#F1F5F9" stroke="#94A3B8" stroke-width="1"/>
+  <text x="245" y="362" font-family="'JetBrains Mono', 'Roboto Mono', Consolas, 'Courier New', monospace" font-size="10" font-weight="bold" fill="#0F172A" text-anchor="start">T1: 24px Bold / LH 32px</text>
+  <rect x="58" y="382" width="343" height="64" rx="10" fill="#FFFFFF" stroke="#0F172A" stroke-width="1.5"/>
+  <text x="70" y="404" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="bold" fill="#475569" text-anchor="start">● Điểm đón</text>
+  <text x="70" y="428" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="15" font-weight="normal" fill="#0F172A" text-anchor="start">Số 12 Ngõ 85 Phố Hàng Nón, Hoàn Kiếm, HN</text>
+  <rect x="58" y="454" width="343" height="64" rx="10" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+  <text x="70" y="476" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="bold" fill="#475569" text-anchor="start">■ Điểm đến</text>
+  <text x="70" y="500" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="15" font-weight="normal" fill="#0F172A" text-anchor="start">Sân bay quốc tế Nội Bài, Sóc Sơn</text>
+  <text x="58" y="534" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="bold" fill="#475569" text-anchor="start">Địa điểm gần đây</text>
+  <rect x="58" y="542" width="343" height="48" rx="8" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="70" y="563" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="15" font-weight="bold" fill="#0F172A" text-anchor="start">Văn phòng</text>
+  <text x="70" y="581" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="normal" fill="#64748B" text-anchor="start">Tòa nhà Keangnam, Phạm Hùng</text>
+  <rect x="58" y="598" width="343" height="48" rx="8" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="70" y="619" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="15" font-weight="bold" fill="#0F172A" text-anchor="start">Nhà</text>
+  <text x="70" y="637" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="normal" fill="#64748B" text-anchor="start">12 Ngõ 85 Hàng Nón, Hoàn Kiếm</text>
+  <rect x="58" y="654" width="343" height="48" rx="8" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="70" y="675" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="15" font-weight="bold" fill="#0F172A" text-anchor="start">Ga Hà Nội</text>
+  <text x="70" y="693" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="normal" fill="#64748B" text-anchor="start">120 Lê Duẩn, Hoàn Kiếm</text>
+  <rect x="58" y="874" width="343" height="48" rx="10" fill="#10B981"/>
+  <text x="229.5" y="904" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="16" font-weight="bold" fill="#0F172A" text-anchor="middle">Tìm xe</text>
+  <text x="643.5" y="132" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="bold" fill="#1E293B" text-anchor="middle">Bước 3: Kiểm thử địa chỉ dài 2 dòng + &#x27;...&#x27;</text>
+  <rect x="456" y="142" width="375" height="812" rx="16" fill="#F8FAFC" stroke="#0F172A" stroke-width="2"/>
+  <rect x="472.0" y="144" width="73.75" height="808" rx="0" fill="#F43F5E" fill-opacity="0.07"/>
+  <rect x="561.75" y="144" width="73.75" height="808" rx="0" fill="#F43F5E" fill-opacity="0.07"/>
+  <rect x="651.5" y="144" width="73.75" height="808" rx="0" fill="#F43F5E" fill-opacity="0.07"/>
+  <rect x="741.25" y="144" width="73.75" height="808" rx="0" fill="#F43F5E" fill-opacity="0.07"/>
+  <text x="472" y="163" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="11" font-weight="bold" fill="#334155" text-anchor="start">09:41</text>
+  <text x="815" y="163" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="10.5" font-weight="bold" fill="#334155" text-anchor="end">5G • 100%</text>
+  <text x="831" y="968" font-family="'JetBrains Mono', 'Roboto Mono', Consolas, 'Courier New', monospace" font-size="10.5" font-weight="bold" fill="#475569" text-anchor="end">375 × 812 px</text>
+  <rect x="472" y="182" width="343" height="152" rx="12" fill="#E2E8F0"/>
+  <text x="643.5" y="264" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="16" font-weight="bold" fill="#475569" text-anchor="middle">Bản đồ</text>
+  <text x="472" y="366" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="24" font-weight="bold" fill="#0F172A" text-anchor="start">Đặt chuyến xe</text>
+  <rect x="472" y="382" width="343" height="80" rx="10" fill="#FFFFFF" stroke="#0F172A" stroke-width="1.5"/>
+  <text x="484" y="402" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="bold" fill="#475569" text-anchor="start">● Điểm đón (Giãn tối đa 2 dòng = cao 80px)</text>
+  <text x="484" y="426" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="15" font-weight="normal" fill="#0F172A" text-anchor="start">Sảnh B, Tòa nhà Lotte Center, Số 54 Phố</text>
+  <text x="484" y="450" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="15" font-weight="normal" fill="#0F172A" text-anchor="start">Liễu Giai, Phường Cống Vị, Quận Ba Đình...</text>
+  <rect x="472" y="470" width="343" height="80" rx="10" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+  <text x="484" y="490" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="bold" fill="#475569" text-anchor="start">■ Điểm đến (Giãn tối đa 2 dòng + &#x27;...&#x27;)</text>
+  <text x="484" y="514" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="15" font-weight="normal" fill="#0F172A" text-anchor="start">Cổng số 3, Nhà ga hành khách Quốc tế T2,</text>
+  <text x="484" y="538" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="15" font-weight="normal" fill="#0F172A" text-anchor="start">Cảng hàng không Quốc tế Nội Bài, Sóc Sơn...</text>
+  <text x="472" y="566" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="bold" fill="#475569" text-anchor="start">Địa điểm gần đây</text>
+  <rect x="472" y="574" width="343" height="48" rx="8" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="484" y="604" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="15" font-weight="bold" fill="#0F172A" text-anchor="start">Văn phòng</text>
+  <rect x="472" y="630" width="343" height="48" rx="8" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="484" y="660" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="15" font-weight="bold" fill="#0F172A" text-anchor="start">Nhà</text>
+  <rect x="472" y="686" width="343" height="48" rx="8" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="484" y="716" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="15" font-weight="bold" fill="#0F172A" text-anchor="start">Ga Hà Nội</text>
+  <rect x="472" y="874" width="343" height="48" rx="10" fill="#10B981"/>
+  <text x="643.5" y="904" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="16" font-weight="bold" fill="#0F172A" text-anchor="middle">Tìm xe</text>
+  <rect x="480" y="848" width="349.9" height="20" rx="4" fill="#F1F5F9" stroke="#94A3B8" stroke-width="1"/>
+  <text x="488" y="862" font-family="'JetBrains Mono', 'Roboto Mono', Consolas, 'Courier New', monospace" font-size="10" font-weight="bold" fill="#0F172A" text-anchor="start">✓ Nút Tìm xe giữ nguyên y = 732px (không bị đẩy tràn)</text>
+  <rect x="888" y="82" width="676.0" height="26" rx="6" fill="#1E293B"/>
+  <text x="902" y="100" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="12.5" font-weight="bold" fill="#FFFFFF" text-anchor="start">Section: Report (Tính cước 3 cuốc mẫu, Đối chiếu Checklist &amp; Ứng dụng riêng)</text>
+  <rect x="888" y="112" width="708" height="884" rx="12" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.6"/>
+  <rect x="906" y="136" width="672" height="162" rx="8" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.2"/>
+  <rect x="906" y="136" width="5" height="162" rx="2" fill="#0F172A"/>
+  <text x="922" y="160" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="bold" fill="#0F172A" text-anchor="start">Bước 1: Tính cước ba cuốc xe mẫu (Ghi rõ từng phép tính)</text>
+  <text x="922" y="181" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#1E293B" text-anchor="start">1. Cuốc 4 km (trời khô): 12.000 + (4 - 2) × 4.500 = 12.000 + 2 × 4.500 =</text>
+  <text x="922" y="199" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#1E293B" text-anchor="start">   12.000 + 9.000 = 21.000đ.</text>
+  <text x="922" y="217" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#1E293B" text-anchor="start">2. Cuốc 28 km (trời khô): 12.000 + (28 - 2) × 4.500 = 12.000 + 26 × 4.500</text>
+  <text x="922" y="235" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#1E293B" text-anchor="start">   = 12.000 + 117.000 = 129.000đ.</text>
+  <text x="922" y="253" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#1E293B" text-anchor="start">3. Cuốc 10 km (trời mưa ×1.2): (12.000 + (10 - 2) × 4.500) × 1.2 = (12.000</text>
+  <text x="922" y="271" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#1E293B" text-anchor="start">   + 36.000) × 1.2 = 48.000 × 1.2 = 57.600đ.</text>
+  <rect x="906" y="310" width="672" height="252" rx="8" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.2"/>
+  <rect x="906" y="310" width="5" height="252" rx="2" fill="#0F172A"/>
+  <text x="922" y="334" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="bold" fill="#0F172A" text-anchor="start">Bước 2 &amp; 3: Đối chiếu 5 tiêu chí Checklist &amp; Kiểm thử địa chỉ dài</text>
+  <text x="922" y="355" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#1E293B" text-anchor="start">• Ý 1 (Lưới &amp; 8pt): Khung 375×812, lưới 4 cột (lề 16, rãnh 16); mọi chiều</text>
+  <text x="922" y="373" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#1E293B" text-anchor="start">   cao/khoảng cách là bội số của 8 (8, 16, 24, 48, 64, 80, 152px).</text>
+  <text x="922" y="391" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#1E293B" text-anchor="start">• Ý 2 (Đủ 4 khối): Ô điểm đón, ô điểm đến, 3 địa điểm gần đây (Văn phòng,</text>
+  <text x="922" y="409" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#1E293B" text-anchor="start">   Nhà, Ga Hà Nội), nút Tìm xe cao 48px.</text>
+  <text x="922" y="427" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#1E293B" text-anchor="start">• Ý 3 (Màu &amp; Bản đồ): Duy nhất nút Tìm xe dùng #10B981 chữ #0F172A</text>
+  <text x="922" y="445" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#1E293B" text-anchor="start">   (7,04:1); bản đồ là khung phẳng #E2E8F0 ghi &#x27;Bản đồ&#x27;.</text>
+  <text x="922" y="463" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#1E293B" text-anchor="start">• Ý 4 (Ba tầng chữ &amp; Cắt dòng): Tiêu đề 24px Bold / LH 32px; Nội dung 16px</text>
+  <text x="922" y="481" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#1E293B" text-anchor="start">   Reg / LH 24px; Ghi chú 12px Reg / LH 18px. Địa chỉ dài giãn tối đa 2 dòng</text>
+  <text x="922" y="499" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#1E293B" text-anchor="start">   (cao 64px -&gt; 80px) rồi ngắt &#x27;...&#x27;.</text>
+  <text x="922" y="517" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#1E293B" text-anchor="start">• Ý 5 (F-Pattern &amp; Cố định nút): Quét từ Tiêu đề -&gt; Điểm đón -&gt; Điểm đến</text>
+  <text x="922" y="535" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#1E293B" text-anchor="start">   -&gt; 3 địa điểm gần đây -&gt; Nút Tìm xe giữ nguyên tại đáy (y = 732px).</text>
+  <rect x="906" y="574" width="672" height="216" rx="8" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.2"/>
+  <rect x="906" y="574" width="5" height="216" rx="2" fill="#0F172A"/>
+  <text x="922" y="598" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="bold" fill="#0F172A" text-anchor="start">Bước 4: Thử với màn hình Tìm khách sạn (App Traveloka/Agoda) &amp; 2 dòng ghi nhận</text>
+  <text x="922" y="619" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#1E293B" text-anchor="start">• 4 phần tử trên lưới 4 cột (375px): (1) Ô Điểm đến/Khách sạn (Cột 1–4, tối</text>
+  <text x="922" y="637" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#1E293B" text-anchor="start">   đa 2 dòng + &#x27;...&#x27;); (2) Ô Ngày nhận/trả phòng (Cột 1–4); (3) Danh sách 3</text>
+  <text x="922" y="655" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#1E293B" text-anchor="start">   thành phố gần đây; (4) Nút &#x27;Tìm phòng&#x27; cao 48px ở đáy (#2563EB chữ #FFFFFF</text>
+  <text x="922" y="673" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#1E293B" text-anchor="start">   đạt 5,17:1 ≥ 4,5:1).</text>
+  <text x="922" y="691" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#1E293B" text-anchor="start">• Mình đã áp dụng ở đâu (1): Khóa tối đa 2 dòng có dấu &#x27;...&#x27; cho ô nhập tên</text>
+  <text x="922" y="709" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#1E293B" text-anchor="start">   khách sạn dài trên Traveloka để không đẩy nút &#x27;Tìm phòng&#x27; tụt khỏi màn</text>
+  <text x="922" y="727" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#1E293B" text-anchor="start">   hình.</text>
+  <text x="922" y="745" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#1E293B" text-anchor="start">• Mình đã áp dụng ở đâu (2): Thu gọn khung bản đồ xem trước về mảng 152px</text>
+  <text x="922" y="763" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#1E293B" text-anchor="start">   đầu màn hình thay vì phủ kín nền gây rối các ô nhập liệu.</text>
+</svg>

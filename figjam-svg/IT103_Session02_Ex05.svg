@@ -1,0 +1,114 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1560" height="980" viewBox="0 0 1560 980">
+  <defs>
+    <pattern id="dotgrid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.2" fill="#CBD5E1"/>
+    </pattern>
+    <marker id="arrow" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto">
+      <polygon points="0 0, 10 4, 0 8" fill="#EF4444"/>
+    </marker>
+  </defs>
+  <rect width="1560" height="980" fill="#F1F5F9"/>
+  <rect width="1560" height="980" fill="url(#dotgrid)"/>
+  <rect x="24" y="16" width="1512" height="56" rx="10" fill="#0F172A"/>
+  <text x="44" y="41" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="18" font-weight="bold" fill="#FFFFFF">[Tên Lớp]_IT103_Session02_Ex05</text>
+  <text x="44" y="61" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="12.5" fill="#CBD5E1">Bài 2.5: Hệ thống Lưới 4 cột (375px) / 8 cột (768px) &amp; Quy tắc 8pt Grid</text>
+  <rect x="24" y="82" width="650.5" height="26" rx="6" fill="#1E293B"/>
+  <text x="38" y="100" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="12.5" font-weight="bold" fill="#FFFFFF" text-anchor="start">Section: Design (Khung 375×812 Lưới 4 cột chuẩn &amp; Khung ứng dụng thực tế)</text>
+  <rect x="24" y="112" width="830" height="844" rx="12" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.6"/>
+  <text x="231.5" y="130" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="bold" fill="#1E293B" text-anchor="middle">Bước 3: Chi tiết chuyến đi (4 cột: lề 16, rãnh 16)</text>
+  <rect x="44" y="140" width="375" height="812" rx="16" fill="#F8FAFC" stroke="#0F172A" stroke-width="2"/>
+  <rect x="60.0" y="142" width="73.75" height="808" rx="0" fill="#F43F5E" fill-opacity="0.07"/>
+  <rect x="149.75" y="142" width="73.75" height="808" rx="0" fill="#F43F5E" fill-opacity="0.07"/>
+  <rect x="239.5" y="142" width="73.75" height="808" rx="0" fill="#F43F5E" fill-opacity="0.07"/>
+  <rect x="329.25" y="142" width="73.75" height="808" rx="0" fill="#F43F5E" fill-opacity="0.07"/>
+  <text x="60" y="161" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="11" font-weight="bold" fill="#334155" text-anchor="start">09:41</text>
+  <text x="403" y="161" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="10.5" font-weight="bold" fill="#334155" text-anchor="end">5G • 100%</text>
+  <text x="419" y="966" font-family="'JetBrains Mono', 'Roboto Mono', Consolas, 'Courier New', monospace" font-size="10.5" font-weight="bold" fill="#475569" text-anchor="end">375 × 812 px</text>
+  <rect x="45" y="172" width="373" height="56" rx="0" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="60" y="206" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="16" font-weight="bold" fill="#0F172A" text-anchor="start">←  Chi tiết chuyến đi</text>
+  <rect x="254" y="190" width="123.1" height="20" rx="4" fill="#F1F5F9" stroke="#94A3B8" stroke-width="1"/>
+  <text x="262" y="204" font-family="'JetBrains Mono', 'Roboto Mono', Consolas, 'Courier New', monospace" font-size="10" font-weight="bold" fill="#0F172A" text-anchor="start">Top bar: cao 56px</text>
+  <rect x="60" y="230" width="230.2" height="20" rx="4" fill="#F1F5F9" stroke="#94A3B8" stroke-width="1"/>
+  <text x="68" y="244" font-family="'JetBrains Mono', 'Roboto Mono', Consolas, 'Courier New', monospace" font-size="10" font-weight="bold" fill="#0F172A" text-anchor="start">↕ Khoảng cách: 16px (bội số của 8)</text>
+  <rect x="60" y="244" width="343" height="96" rx="12" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.4"/>
+  <text x="76" y="280" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="15" font-weight="bold" fill="#0F172A" text-anchor="start">Tài xế: Phạm Quốc Bảo • 4.9 ★</text>
+  <text x="76" y="308" font-family="'JetBrains Mono', 'Roboto Mono', Consolas, 'Courier New', monospace" font-size="13" font-weight="normal" fill="#475569" text-anchor="start">Biển số: 30H-452.88 • Đệm 16px</text>
+  <rect x="209" y="316" width="198.7" height="20" rx="4" fill="#F1F5F9" stroke="#94A3B8" stroke-width="1"/>
+  <text x="217" y="330" font-family="'JetBrains Mono', 'Roboto Mono', Consolas, 'Courier New', monospace" font-size="10" font-weight="bold" fill="#0F172A" text-anchor="start">Rộng 4 cột = 343px • Cao 96px</text>
+  <rect x="60" y="341" width="173.5" height="20" rx="4" fill="#F1F5F9" stroke="#94A3B8" stroke-width="1"/>
+  <text x="68" y="355" font-family="'JetBrains Mono', 'Roboto Mono', Consolas, 'Courier New', monospace" font-size="10" font-weight="bold" fill="#0F172A" text-anchor="start">↕ Khoảng cách 2 thẻ: 16px</text>
+  <rect x="60" y="356" width="343" height="168" rx="12" fill="#FFFFFF" stroke="#0F172A" stroke-width="1.6"/>
+  <rect x="60" y="356" width="343" height="168" rx="12" fill="none" stroke="#94A3B8" stroke-width="1" stroke-dasharray="4,3"/>
+  <text x="76" y="390" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="14" font-weight="bold" fill="#0F172A" text-anchor="start">Thẻ cước phí (4 cột = 343px, đệm 16px)</text>
+  <text x="76" y="424" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="13.5" font-weight="normal" fill="#334155" text-anchor="start">Cước quãng đường 6 km</text>
+  <text x="387" y="424" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="13.5" font-weight="bold" fill="#0F172A" text-anchor="end">30.000đ</text>
+  <text x="76" y="454" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="13.5" font-weight="normal" fill="#334155" text-anchor="start">Giảm giá ưu đãi thẻ</text>
+  <text x="387" y="454" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="13.5" font-weight="bold" fill="#0F172A" text-anchor="end">-5.000đ</text>
+  <line x1="76" y1="472" x2="387" y2="472" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="76" y="502" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="16" font-weight="bold" fill="#0F172A" text-anchor="start">Tổng thanh toán</text>
+  <text x="387" y="502" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="20" font-weight="bold" fill="#0F172A" text-anchor="end">25.000đ</text>
+  <rect x="60" y="528" width="148.29999999999998" height="20" rx="4" fill="#F1F5F9" stroke="#94A3B8" stroke-width="1"/>
+  <text x="68" y="542" font-family="'JetBrains Mono', 'Roboto Mono', Consolas, 'Courier New', monospace" font-size="10" font-weight="bold" fill="#0F172A" text-anchor="start">↕ Cách thẻ 24px (3×8)</text>
+  <rect x="60" y="548" width="164" height="48" rx="8" fill="#10B981"/>
+  <text x="142" y="578" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="14" font-weight="bold" fill="#0F172A" text-anchor="middle">Đánh giá chuyến</text>
+  <rect x="60" y="604" width="217.6" height="20" rx="4" fill="#F1F5F9" stroke="#94A3B8" stroke-width="1"/>
+  <text x="68" y="618" font-family="'JetBrains Mono', 'Roboto Mono', Consolas, 'Courier New', monospace" font-size="10" font-weight="bold" fill="#0F172A" text-anchor="start">Cột 1–2: rộng 163,5px • cao 48px</text>
+  <text x="643.5" y="130" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="bold" fill="#1E293B" text-anchor="middle">Bước 4: Chi tiết đơn Tiki/Shopee trên Lưới 4 cột</text>
+  <rect x="456" y="140" width="375" height="812" rx="16" fill="#F8FAFC" stroke="#0F172A" stroke-width="2"/>
+  <rect x="472.0" y="142" width="73.75" height="808" rx="0" fill="#F43F5E" fill-opacity="0.07"/>
+  <rect x="561.75" y="142" width="73.75" height="808" rx="0" fill="#F43F5E" fill-opacity="0.07"/>
+  <rect x="651.5" y="142" width="73.75" height="808" rx="0" fill="#F43F5E" fill-opacity="0.07"/>
+  <rect x="741.25" y="142" width="73.75" height="808" rx="0" fill="#F43F5E" fill-opacity="0.07"/>
+  <text x="472" y="161" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="11" font-weight="bold" fill="#334155" text-anchor="start">09:41</text>
+  <text x="815" y="161" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="10.5" font-weight="bold" fill="#334155" text-anchor="end">5G • 100%</text>
+  <text x="831" y="966" font-family="'JetBrains Mono', 'Roboto Mono', Consolas, 'Courier New', monospace" font-size="10.5" font-weight="bold" fill="#475569" text-anchor="end">375 × 812 px</text>
+  <rect x="472" y="188" width="343" height="112" rx="12" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.4"/>
+  <text x="488" y="224" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="14" font-weight="bold" fill="#0F172A" text-anchor="start">Phần tử 1 (Cột 1–4): Thẻ sản phẩm</text>
+  <text x="488" y="252" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="12.5" font-weight="normal" fill="#475569" text-anchor="start">Tai nghe Bluetooth • Đệm 16px, cao 112px</text>
+  <rect x="472" y="316" width="164" height="48" rx="8" fill="#FFFFFF" stroke="#64748B" stroke-width="1.5"/>
+  <text x="554" y="346" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="bold" fill="#0F172A" text-anchor="middle">Chat Shop (Cột 1–2)</text>
+  <rect x="652" y="316" width="163" height="48" rx="8" fill="#2563EB"/>
+  <text x="733.5" y="346" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="bold" fill="#FFFFFF" text-anchor="middle">Mua lại (Cột 3–4)</text>
+  <rect x="472" y="374" width="249.1" height="20" rx="4" fill="#F1F5F9" stroke="#94A3B8" stroke-width="1"/>
+  <text x="480" y="388" font-family="'JetBrains Mono', 'Roboto Mono', Consolas, 'Courier New', monospace" font-size="10" font-weight="bold" fill="#0F172A" text-anchor="start">Rãnh giữa Cột 2 &amp; 3 = 16px • Cao 48px</text>
+  <rect x="878" y="82" width="659.0" height="26" rx="6" fill="#1E293B"/>
+  <text x="892" y="100" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="12.5" font-weight="bold" fill="#FFFFFF" text-anchor="start">Section: Report (10 giá trị sai, Phép tính cột 73,75px &amp; Ứng dụng thực tế)</text>
+  <rect x="878" y="112" width="658" height="844" rx="12" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.6"/>
+  <rect x="896" y="136" width="622" height="306" rx="8" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.2"/>
+  <rect x="896" y="136" width="5" height="306" rx="2" fill="#0F172A"/>
+  <text x="912" y="160" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="bold" fill="#0F172A" text-anchor="start">Bước 1: Toàn bộ 10 giá trị sai ở hai bảng &amp; Giá trị đúng chuẩn 8pt</text>
+  <text x="912" y="181" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#1E293B" text-anchor="start">1. Điện thoại 375px — Số cột: 12 cột -&gt; Sửa thành 4 cột.</text>
+  <text x="912" y="199" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#1E293B" text-anchor="start">2. Điện thoại 375px — Lề (Margin): 20px -&gt; Sửa thành 16px.</text>
+  <text x="912" y="217" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#1E293B" text-anchor="start">3. Điện thoại 375px — Rãnh (Gutter): 10px -&gt; Sửa thành 16px.</text>
+  <text x="912" y="235" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#1E293B" text-anchor="start">4. Máy tính bảng 768px — Số cột: 6 cột -&gt; Sửa thành 8 cột.</text>
+  <text x="912" y="253" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#1E293B" text-anchor="start">5. Máy tính bảng 768px — Lề (Margin): 30px -&gt; Sửa thành 24px.</text>
+  <text x="912" y="271" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#1E293B" text-anchor="start">6. Máy tính bảng 768px — Rãnh (Gutter): 12px -&gt; Sửa thành 16px.</text>
+  <text x="912" y="289" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#1E293B" text-anchor="start">7. Đệm trong thẻ cước phí: 7px -&gt; Sửa thành 8px (làm tròn bội số 8</text>
+  <text x="912" y="307" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#1E293B" text-anchor="start">   gần nhất; ở Bước 3 đặt đệm 16px).</text>
+  <text x="912" y="325" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#1E293B" text-anchor="start">8. Khoảng cách giữa thẻ tài xế và thẻ cước phí: 11px -&gt; Sửa thành</text>
+  <text x="912" y="343" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#1E293B" text-anchor="start">   8px (bội số 8 gần nhất của 11; thực tế khuyến nghị 16px).</text>
+  <text x="912" y="361" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#1E293B" text-anchor="start">• 9. Khoảng cách từ thanh trên đến thẻ đầu tiên: 13px -&gt; Sửa thành</text>
+  <text x="912" y="379" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#1E293B" text-anchor="start">   16px (bội số 8 gần nhất của 13).</text>
+  <text x="912" y="397" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#1E293B" text-anchor="start">• 10. Chiều cao nút Đánh giá chuyến: 45px -&gt; Sửa thành 48px (bội số 8</text>
+  <text x="912" y="415" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#1E293B" text-anchor="start">   gần nhất &amp; đạt vùng chạm di động).</text>
+  <rect x="896" y="454" width="622" height="126" rx="8" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.2"/>
+  <rect x="896" y="454" width="5" height="126" rx="2" fill="#0F172A"/>
+  <text x="912" y="478" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="bold" fill="#0F172A" text-anchor="start">Bước 2: Phép tính kích thước cột trên Điện thoại 375px</text>
+  <text x="912" y="499" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#1E293B" text-anchor="start">• Vùng nội dung (Content width): 375 - 2 × 16 = 343px.</text>
+  <text x="912" y="517" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#1E293B" text-anchor="start">• Bề rộng 1 cột: (343 - 3 × 16) ÷ 4 = 295 ÷ 4 = 73,75px,</text>
+  <text x="912" y="535" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#1E293B" text-anchor="start">• Bề rộng nút rộng 2 cột (gồm 2 cột + 1 rãnh giữa): 2 × 73,75 + 16 =</text>
+  <text x="912" y="553" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#1E293B" text-anchor="start">   147,5 + 16 = 163,5px,</text>
+  <rect x="896" y="592" width="622" height="234" rx="8" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.2"/>
+  <rect x="896" y="592" width="5" height="234" rx="2" fill="#0F172A"/>
+  <text x="912" y="616" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="bold" fill="#0F172A" text-anchor="start">Bước 4: Thử trên ứng dụng thương mại điện tử &amp; 2 dòng ghi nhận</text>
+  <text x="912" y="637" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#1E293B" text-anchor="start">• 3 phần tử trên lưới 4 cột (375px): (1) Thẻ sản phẩm trải Cột 1–4</text>
+  <text x="912" y="655" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#1E293B" text-anchor="start">   (343px, cao 112px); (2) Nút &#x27;Chat Shop&#x27; ở Cột 1–2 (163,5px, cao</text>
+  <text x="912" y="673" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#1E293B" text-anchor="start">   48px); (3) Nút &#x27;Mua lại&#x27; ở Cột 3–4 (163,5px, cao 48px), cách thẻ</text>
+  <text x="912" y="691" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#1E293B" text-anchor="start">   trên 16px.</text>
+  <text x="912" y="709" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#1E293B" text-anchor="start">• Mình đã áp dụng ở đâu (1): Chuẩn hóa toàn bộ lề hai bên màn hình Chi</text>
+  <text x="912" y="727" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#1E293B" text-anchor="start">   tiết đơn hàng mobile về 16px và rãnh 16px để 2 nút hành động phụ</text>
+  <text x="912" y="745" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#1E293B" text-anchor="start">   chia đôi cân xứng.</text>
+  <text x="912" y="763" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#1E293B" text-anchor="start">• Mình đã áp dụng ở đâu (2): Chuyển các khoảng đệm lẻ (10px, 13px,</text>
+  <text x="912" y="781" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#1E293B" text-anchor="start">   45px) về bội số của 8 (8px, 16px, 48px) giúp nhịp dọc giao diện đều</text>
+  <text x="912" y="799" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#1E293B" text-anchor="start">   đặn.</text>
+</svg>

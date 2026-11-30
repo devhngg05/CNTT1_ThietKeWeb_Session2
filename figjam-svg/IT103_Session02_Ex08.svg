@@ -1,0 +1,125 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1560" height="990" viewBox="0 0 1560 990">
+  <defs>
+    <pattern id="dotgrid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.2" fill="#CBD5E1"/>
+    </pattern>
+    <marker id="arrow" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto">
+      <polygon points="0 0, 10 4, 0 8" fill="#EF4444"/>
+    </marker>
+  </defs>
+  <rect width="1560" height="990" fill="#F1F5F9"/>
+  <rect width="1560" height="990" fill="url(#dotgrid)"/>
+  <rect x="24" y="16" width="1512" height="56" rx="10" fill="#0F172A"/>
+  <text x="44" y="41" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="18" font-weight="bold" fill="#FFFFFF">[Tên Lớp]_IT103_Session02_Ex08</text>
+  <text x="44" y="61" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="12.5" fill="#CBD5E1">Bài 2.8: Thiết kế Thang chữ Hóa đơn, Gióng cột số liệu &amp; Mã Monospace</text>
+  <rect x="24" y="82" width="676.0" height="26" rx="6" fill="#1E293B"/>
+  <text x="38" y="100" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="12.5" font-weight="bold" fill="#FFFFFF" text-anchor="start">Section: Design (Hóa đơn 8 nội dung gióng cột tiền, Phóng to Mã &amp; App riêng)</text>
+  <rect x="24" y="112" width="830" height="854" rx="12" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.6"/>
+  <text x="231.5" y="130" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="bold" fill="#1E293B" text-anchor="middle">Bước 2: Hóa đơn chuyến đi 375×812 (8 nội dung)</text>
+  <rect x="44" y="140" width="375" height="812" rx="16" fill="#F8FAFC" stroke="#0F172A" stroke-width="2"/>
+  <rect x="60.0" y="142" width="73.75" height="808" rx="0" fill="#F43F5E" fill-opacity="0.07"/>
+  <rect x="149.75" y="142" width="73.75" height="808" rx="0" fill="#F43F5E" fill-opacity="0.07"/>
+  <rect x="239.5" y="142" width="73.75" height="808" rx="0" fill="#F43F5E" fill-opacity="0.07"/>
+  <rect x="329.25" y="142" width="73.75" height="808" rx="0" fill="#F43F5E" fill-opacity="0.07"/>
+  <text x="60" y="161" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="11" font-weight="bold" fill="#334155" text-anchor="start">09:41</text>
+  <text x="403" y="161" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="10.5" font-weight="bold" fill="#334155" text-anchor="end">5G • 100%</text>
+  <text x="419" y="966" font-family="'JetBrains Mono', 'Roboto Mono', Consolas, 'Courier New', monospace" font-size="10.5" font-weight="bold" fill="#475569" text-anchor="end">375 × 812 px</text>
+  <rect x="60" y="188" width="343" height="560" rx="16" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+  <text x="76" y="226" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="22" font-weight="bold" fill="#0F172A" text-anchor="start">Hóa đơn chuyến đi</text>
+  <rect x="256" y="208" width="160.9" height="20" rx="4" fill="#F1F5F9" stroke="#94A3B8" stroke-width="1"/>
+  <text x="264" y="222" font-family="'JetBrains Mono', 'Roboto Mono', Consolas, 'Courier New', monospace" font-size="10" font-weight="bold" fill="#0F172A" text-anchor="start">H2: 24px Bold / LH 30px</text>
+  <text x="76" y="276" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="32" font-weight="bold" fill="#0F172A" text-anchor="start">68.400đ</text>
+  <rect x="226" y="256" width="179.79999999999998" height="20" rx="4" fill="#F1F5F9" stroke="#94A3B8" stroke-width="1"/>
+  <text x="234" y="270" font-family="'JetBrains Mono', 'Roboto Mono', Consolas, 'Courier New', monospace" font-size="10" font-weight="bold" fill="#0F172A" text-anchor="start">1. H1: 32px Bold / LH 40px</text>
+  <line x1="76" y1="296" x2="387" y2="296" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="76" y="328" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="15.5" font-weight="normal" fill="#1E293B" text-anchor="start">Cước 12 km</text>
+  <text x="387" y="328" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="15.5" font-weight="bold" fill="#0F172A" text-anchor="end">57.000đ</text>
+  <text x="76" y="358" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="15.5" font-weight="normal" fill="#1E293B" text-anchor="start">Phụ phí giờ cao điểm x1.2</text>
+  <text x="387" y="358" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="15.5" font-weight="bold" fill="#0F172A" text-anchor="end">+11.400đ</text>
+  <text x="76" y="390" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="16" font-weight="bold" fill="#0F172A" text-anchor="start">Tổng thanh toán</text>
+  <text x="387" y="390" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="16" font-weight="bold" fill="#0F172A" text-anchor="end">68.400đ</text>
+  <rect x="76" y="402" width="331.0" height="20" rx="4" fill="#F1F5F9" stroke="#94A3B8" stroke-width="1"/>
+  <text x="84" y="416" font-family="'JetBrains Mono', 'Roboto Mono', Consolas, 'Courier New', monospace" font-size="10" font-weight="bold" fill="#0F172A" text-anchor="start">2 &amp; 3. Body 16px / LH 24px • Tiền gióng thẳng phải</text>
+  <line x1="76" y1="436" x2="387" y2="436" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="76" y="470" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="19" font-weight="bold" fill="#0F172A" text-anchor="start">Tài xế: Lê Quang Minh</text>
+  <rect x="76" y="480" width="242.79999999999998" height="20" rx="4" fill="#F1F5F9" stroke="#94A3B8" stroke-width="1"/>
+  <text x="84" y="494" font-family="'JetBrains Mono', 'Roboto Mono', Consolas, 'Courier New', monospace" font-size="10" font-weight="bold" fill="#0F172A" text-anchor="start">5. H3: Inter 20px SemiBold / LH 26px</text>
+  <text x="76" y="530" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="15" font-weight="normal" fill="#1E293B" text-anchor="start">Lộ trình: 85 Hàng Nón → Sân bay Nội Bài</text>
+  <rect x="76" y="540" width="286.9" height="20" rx="4" fill="#F1F5F9" stroke="#94A3B8" stroke-width="1"/>
+  <text x="84" y="554" font-family="'JetBrains Mono', 'Roboto Mono', Consolas, 'Courier New', monospace" font-size="10" font-weight="bold" fill="#0F172A" text-anchor="start">4. Body: Inter 16px Reg / LH 24px (≤2 dòng)</text>
+  <rect x="76" y="576" width="311" height="68" rx="8" fill="#F8FAFC" stroke="#94A3B8" stroke-width="1"/>
+  <text x="88" y="602" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="14" font-weight="normal" fill="#475569" text-anchor="start">Biển số xe:</text>
+  <text x="375" y="602" font-family="'JetBrains Mono', 'Roboto Mono', Consolas, 'Courier New', monospace" font-size="16" font-weight="bold" fill="#0F172A" text-anchor="end">30K-108.01</text>
+  <text x="88" y="630" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="14" font-weight="normal" fill="#475569" text-anchor="start">Mã chuyến:</text>
+  <text x="375" y="630" font-family="'JetBrains Mono', 'Roboto Mono', Consolas, 'Courier New', monospace" font-size="16" font-weight="bold" fill="#0F172A" text-anchor="end">GR-20108K</text>
+  <rect x="76" y="652" width="293.2" height="20" rx="4" fill="#F1F5F9" stroke="#94A3B8" stroke-width="1"/>
+  <text x="84" y="666" font-family="'JetBrains Mono', 'Roboto Mono', Consolas, 'Courier New', monospace" font-size="10" font-weight="bold" fill="#0F172A" text-anchor="start">6 &amp; 7. Body Mono: Roboto Mono 16px / LH 24px</text>
+  <text x="76" y="706" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="normal" fill="#64748B" text-anchor="start">Hóa đơn điện tử đã gửi về email của bạn</text>
+  <rect x="76" y="716" width="242.79999999999998" height="20" rx="4" fill="#F1F5F9" stroke="#94A3B8" stroke-width="1"/>
+  <text x="84" y="730" font-family="'JetBrains Mono', 'Roboto Mono', Consolas, 'Courier New', monospace" font-size="10" font-weight="bold" fill="#0F172A" text-anchor="start">8. Caption: Inter 12px Reg / LH 18px</text>
+  <rect x="452" y="140" width="382" height="200" rx="14" fill="#FFFFFF" stroke="#0F172A" stroke-width="1.6"/>
+  <text x="470" y="168" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="bold" fill="#0F172A" text-anchor="start">Bước 3: Phóng to Mã định danh (Roboto Mono)</text>
+  <rect x="470" y="182" width="346" height="82" rx="10" fill="#0F172A"/>
+  <text x="643" y="218" font-family="'JetBrains Mono', 'Roboto Mono', Consolas, 'Courier New', monospace" font-size="22" font-weight="bold" fill="#E2E8F0" text-anchor="middle">30K-108.01</text>
+  <text x="643" y="250" font-family="'JetBrains Mono', 'Roboto Mono', Consolas, 'Courier New', monospace" font-size="22" font-weight="bold" fill="#38BDF8" text-anchor="middle">GR-20108K</text>
+  <text x="470" y="294" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="bold" fill="#0F172A" text-anchor="start">Đếm ký tự dễ nhầm (0, O, 1, I) trong GR-20108K:</text>
+  <text x="470" y="316" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#334155" text-anchor="start">Có 3 ký tự dễ nhầm: số &#x27;0&#x27; (vị trí 5), số &#x27;1&#x27; (vị trí 6), số &#x27;0&#x27; (vị trí 7).</text>
+  <rect x="452" y="366" width="382" height="310" rx="14" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+  <text x="470" y="396" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="bold" fill="#0F172A" text-anchor="start">Bước 4: Gán 4 tầng cho Hóa đơn Điện lực EVN</text>
+  <text x="470" y="444" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="30" font-weight="bold" fill="#0F172A" text-anchor="start">642.000đ</text>
+  <rect x="630" y="426" width="160.9" height="20" rx="4" fill="#F1F5F9" stroke="#94A3B8" stroke-width="1"/>
+  <text x="638" y="440" font-family="'JetBrains Mono', 'Roboto Mono', Consolas, 'Courier New', monospace" font-size="10" font-weight="bold" fill="#0F172A" text-anchor="start">H1: 32px Bold / LH 40px</text>
+  <text x="470" y="492" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="19" font-weight="bold" fill="#0F172A" text-anchor="start">Khách hàng: Trần Quốc Tuấn</text>
+  <rect x="470" y="502" width="186.1" height="20" rx="4" fill="#F1F5F9" stroke="#94A3B8" stroke-width="1"/>
+  <text x="478" y="516" font-family="'JetBrains Mono', 'Roboto Mono', Consolas, 'Courier New', monospace" font-size="10" font-weight="bold" fill="#0F172A" text-anchor="start">H3: 20px SemiBold / LH 26px</text>
+  <text x="470" y="554" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="15" font-weight="normal" fill="#1E293B" text-anchor="start">Điện tiêu thụ: 245 kWh      642.000đ</text>
+  <rect x="470" y="564" width="167.2" height="20" rx="4" fill="#F1F5F9" stroke="#94A3B8" stroke-width="1"/>
+  <text x="478" y="578" font-family="'JetBrains Mono', 'Roboto Mono', Consolas, 'Courier New', monospace" font-size="10" font-weight="bold" fill="#0F172A" text-anchor="start">Body: 16px Reg / LH 24px</text>
+  <text x="470" y="616" font-family="'JetBrains Mono', 'Roboto Mono', Consolas, 'Courier New', monospace" font-size="12" font-weight="normal" fill="#475569" text-anchor="start">Mã KH: PE0100I809 • Đã gửi biên lai SMS</text>
+  <rect x="470" y="626" width="192.4" height="20" rx="4" fill="#F1F5F9" stroke="#94A3B8" stroke-width="1"/>
+  <text x="478" y="640" font-family="'JetBrains Mono', 'Roboto Mono', Consolas, 'Courier New', monospace" font-size="10" font-weight="bold" fill="#0F172A" text-anchor="start">Caption: 12px Mono / LH 18px</text>
+  <rect x="878" y="82" width="608.0" height="26" rx="6" fill="#1E293B"/>
+  <text x="892" y="100" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="12.5" font-weight="bold" fill="#FFFFFF" text-anchor="start">Section: Report (Gán 8 nội dung vào 5 tầng, Đếm ký tự mã &amp; Ứng dụng)</text>
+  <rect x="878" y="112" width="658" height="854" rx="12" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.6"/>
+  <rect x="896" y="136" width="622" height="378" rx="8" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.2"/>
+  <rect x="896" y="136" width="5" height="378" rx="2" fill="#0F172A"/>
+  <text x="912" y="160" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="bold" fill="#0F172A" text-anchor="start">Bước 1: Gán 8 nội dung bắt buộc vào 5 tầng chữ &amp; Phép tính Line-height</text>
+  <text x="912" y="181" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#1E293B" text-anchor="start">1. Tổng thanh toán &#x27;68.400đ&#x27; -&gt; Tầng H1 (Inter 32px Bold, LH: 32 ×</text>
+  <text x="912" y="199" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#1E293B" text-anchor="start">   1,25 = 40px) — nổi bật nhất.</text>
+  <text x="912" y="217" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#1E293B" text-anchor="start">   (Tiêu đề màn hình &#x27;Hóa đơn chuyến đi&#x27; đặt ở Tầng H2: Inter 24px</text>
+  <text x="912" y="235" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#1E293B" text-anchor="start">   Bold, LH: 24 × 1,25 = 30px).</text>
+  <text x="912" y="253" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#1E293B" text-anchor="start">2. Dòng cước &#x27;Cước 12 km: 57.000đ&#x27; -&gt; Tầng Body (Inter 16px</text>
+  <text x="912" y="271" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#1E293B" text-anchor="start">   Regular/SemiBold, LH: 16 × 1,50 = 24px, tiền gióng phải).</text>
+  <text x="912" y="289" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#1E293B" text-anchor="start">3. Dòng phụ phí &#x27;Phụ phí giờ cao điểm x1.2: +11.400đ&#x27; -&gt; Tầng Body</text>
+  <text x="912" y="307" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#1E293B" text-anchor="start">   (Inter 16px Regular, LH: 16 × 1,50 = 24px, tiền gióng phải).</text>
+  <text x="912" y="325" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#1E293B" text-anchor="start">4. Lộ trình &#x27;85 Hàng Nón đến Sân bay Nội Bài&#x27; -&gt; Tầng Body (Inter</text>
+  <text x="912" y="343" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#1E293B" text-anchor="start">   16px Regular, LH: 24px, tối đa 2 dòng).</text>
+  <text x="912" y="361" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#1E293B" text-anchor="start">5. Tên tài xế &#x27;Lê Quang Minh&#x27; -&gt; Tầng H3 (Inter 20px SemiBold, LH:</text>
+  <text x="912" y="379" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#1E293B" text-anchor="start">   20 × 1,30 = 26px).</text>
+  <text x="912" y="397" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#1E293B" text-anchor="start">6. Biển số xe &#x27;30K-108.01&#x27; -&gt; Tầng Body Monospace (Roboto Mono 16px</text>
+  <text x="912" y="415" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#1E293B" text-anchor="start">   Bold, LH: 16 × 1,50 = 24px).</text>
+  <text x="912" y="433" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#1E293B" text-anchor="start">7. Mã chuyến &#x27;GR-20108K&#x27; -&gt; Tầng Body Monospace (Roboto Mono 16px</text>
+  <text x="912" y="451" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#1E293B" text-anchor="start">   Bold, LH: 16 × 1,50 = 24px).</text>
+  <text x="912" y="469" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#1E293B" text-anchor="start">8. Ghi chú &#x27;Hóa đơn điện tử đã gửi về email của bạn&#x27; -&gt; Tầng Caption</text>
+  <text x="912" y="487" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#1E293B" text-anchor="start">   (Inter 12px Regular, LH: 12 × 1,50 = 18px).</text>
+  <rect x="896" y="526" width="622" height="162" rx="8" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.2"/>
+  <rect x="896" y="526" width="5" height="162" rx="2" fill="#0F172A"/>
+  <text x="912" y="550" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="bold" fill="#0F172A" text-anchor="start">Bước 3: Kiểm tra &amp; Đếm ký tự dễ nhầm trong mã chuyến GR-20108K</text>
+  <text x="912" y="571" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#1E293B" text-anchor="start">• Chuỗi &#x27;GR-20108K&#x27; gồm tổng cộng 9 ký tự: G - R - [-] - 2 - 0 - 1 - 0</text>
+  <text x="912" y="589" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#1E293B" text-anchor="start">   - 8 - K.</text>
+  <text x="912" y="607" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#1E293B" text-anchor="start">• Số ký tự thuộc nhóm dễ nhầm (0, O, 1, I): Có đúng 3 ký tự, gồm hai</text>
+  <text x="912" y="625" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#1E293B" text-anchor="start">   chữ số &#x27;0&#x27; (vị trí thứ 5 và thứ 7) và một chữ số &#x27;1&#x27; (vị trí thứ 6).</text>
+  <text x="912" y="643" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#1E293B" text-anchor="start">   Nhờ Roboto Mono, số 0 có gạch chéo tâm và số 1 có móc đầu/chân đế rõ</text>
+  <text x="912" y="661" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#1E293B" text-anchor="start">   ràng.</text>
+  <rect x="896" y="700" width="622" height="198" rx="8" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.2"/>
+  <rect x="896" y="700" width="5" height="198" rx="2" fill="#0F172A"/>
+  <text x="912" y="724" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="bold" fill="#0F172A" text-anchor="start">Bước 4: Thử với Hóa đơn Điện lực trên App thanh toán &amp; 2 dòng ghi nhận</text>
+  <text x="912" y="745" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#1E293B" text-anchor="start">• 4 nội dung ở 4 tầng: (1) Tổng tiền 642.000đ -&gt; H1 32px Bold / LH</text>
+  <text x="912" y="763" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#1E293B" text-anchor="start">   40px; (2) Tên chủ hộ -&gt; H3 20px SemiBold / LH 26px; (3) Sản lượng</text>
+  <text x="912" y="781" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#1E293B" text-anchor="start">   245 kWh -&gt; Body 16px Reg / LH 24px; (4) Mã KH PE0100I809 &amp; ghi chú</text>
+  <text x="912" y="799" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#1E293B" text-anchor="start">   -&gt; Caption 12px Mono / LH 18px.</text>
+  <text x="912" y="817" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#1E293B" text-anchor="start">• Mình đã áp dụng ở đâu (1): Gióng thẳng toàn bộ cột thành tiền sát lề</text>
+  <text x="912" y="835" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#1E293B" text-anchor="start">   phải trên hóa đơn điện/nước hàng tháng để cộng nhẩm nhanh.</text>
+  <text x="912" y="853" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#1E293B" text-anchor="start">• Mình đã áp dụng ở đâu (2): Chuyển mã khách hàng điện lực PE0100I809</text>
+  <text x="912" y="871" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#1E293B" text-anchor="start">   sang font Monospace để không nhập nhầm chữ I và số 1 khi tra cứu.</text>
+</svg>

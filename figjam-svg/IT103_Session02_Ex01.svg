@@ -1,0 +1,132 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1560" height="980" viewBox="0 0 1560 980">
+  <defs>
+    <pattern id="dotgrid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.2" fill="#CBD5E1"/>
+    </pattern>
+    <marker id="arrow" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto">
+      <polygon points="0 0, 10 4, 0 8" fill="#EF4444"/>
+    </marker>
+  </defs>
+  <rect width="1560" height="980" fill="#F1F5F9"/>
+  <rect width="1560" height="980" fill="url(#dotgrid)"/>
+  <rect x="24" y="16" width="1512" height="56" rx="10" fill="#0F172A"/>
+  <text x="44" y="41" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="18" font-weight="bold" fill="#FFFFFF">[Tên Lớp]_IT103_Session02_Ex01</text>
+  <text x="44" y="61" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="12.5" fill="#CBD5E1">Bài 2.1: Độ tương phản WCAG AA &amp; Quy tắc phối màu 60-30-10</text>
+  <rect x="24" y="82" width="616.5" height="26" rx="6" fill="#1E293B"/>
+  <text x="38" y="100" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="12.5" font-weight="bold" fill="#FFFFFF" text-anchor="start">Section: Design (Màn hình đã sửa 375×812 &amp; Màn hình ứng dụng thực tế)</text>
+  <rect x="24" y="112" width="830" height="844" rx="12" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.6"/>
+  <text x="231.5" y="130" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="bold" fill="#1E293B" text-anchor="middle">Bước 2: Xác nhận cuốc xe 375×812 (60-30-10)</text>
+  <rect x="44" y="140" width="375" height="812" rx="16" fill="#F8FAFC" stroke="#0F172A" stroke-width="2"/>
+  <rect x="60.0" y="142" width="73.75" height="808" rx="0" fill="#F43F5E" fill-opacity="0.07"/>
+  <rect x="149.75" y="142" width="73.75" height="808" rx="0" fill="#F43F5E" fill-opacity="0.07"/>
+  <rect x="239.5" y="142" width="73.75" height="808" rx="0" fill="#F43F5E" fill-opacity="0.07"/>
+  <rect x="329.25" y="142" width="73.75" height="808" rx="0" fill="#F43F5E" fill-opacity="0.07"/>
+  <text x="60" y="161" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="11" font-weight="bold" fill="#334155" text-anchor="start">09:41</text>
+  <text x="403" y="161" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="10.5" font-weight="bold" fill="#334155" text-anchor="end">5G • 100%</text>
+  <text x="419" y="966" font-family="'JetBrains Mono', 'Roboto Mono', Consolas, 'Courier New', monospace" font-size="10.5" font-weight="bold" fill="#475569" text-anchor="end">375 × 812 px</text>
+  <rect x="60" y="188" width="343" height="240" rx="12" fill="#E2E8F0" stroke="#CBD5E1" stroke-width="1"/>
+  <text x="231.5" y="298" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="bold" fill="#334155" text-anchor="middle">Khu vực lộ trình 5 km (Nền sáng 60%: #F8FAFC)</text>
+  <text x="231.5" y="320" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#475569" text-anchor="middle">Điểm đón: 12 Chùa Bộc → Điểm đến: Bờ Hồ</text>
+  <rect x="60" y="452" width="343" height="232" rx="16" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+  <rect x="68" y="440" width="255.4" height="20" rx="4" fill="#F1F5F9" stroke="#94A3B8" stroke-width="1"/>
+  <text x="76" y="454" font-family="'JetBrains Mono', 'Roboto Mono', Consolas, 'Courier New', monospace" font-size="10" font-weight="bold" fill="#0F172A" text-anchor="start">Vùng 30% Thẻ cước: #FFFFFF (343×232px)</text>
+  <rect x="76" y="476" width="104" height="28" rx="14" fill="#C2410C"/>
+  <text x="128" y="494" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="bold" fill="#FFFFFF" text-anchor="middle">Mưa x1.2</text>
+  <rect x="190" y="480" width="242.79999999999998" height="20" rx="4" fill="#F1F5F9" stroke="#94A3B8" stroke-width="1"/>
+  <text x="198" y="494" font-family="'JetBrains Mono', 'Roboto Mono', Consolas, 'Courier New', monospace" font-size="10" font-weight="bold" fill="#0F172A" text-anchor="start">12px Bold • #FFFFFF/#C2410C (5,18:1)</text>
+  <text x="76" y="554" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="32" font-weight="bold" fill="#0F172A" text-anchor="start">30.600đ</text>
+  <rect x="224" y="534" width="268.0" height="20" rx="4" fill="#F1F5F9" stroke="#94A3B8" stroke-width="1"/>
+  <text x="232" y="548" font-family="'JetBrains Mono', 'Roboto Mono', Consolas, 'Courier New', monospace" font-size="10" font-weight="bold" fill="#0F172A" text-anchor="start">Inter 32px Bold/40px • #0F172A (17,85:1)</text>
+  <text x="76" y="584" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="normal" fill="#475569" text-anchor="start">Đã gồm phụ phí mưa x1.2 (Cước gốc 5 km: 25.500đ)</text>
+  <rect x="76" y="598" width="305.8" height="20" rx="4" fill="#F1F5F9" stroke="#94A3B8" stroke-width="1"/>
+  <text x="84" y="612" font-family="'JetBrains Mono', 'Roboto Mono', Consolas, 'Courier New', monospace" font-size="10" font-weight="bold" fill="#0F172A" text-anchor="start">Inter 12px Reg/18px • #475569/#FFFFFF (7,58:1)</text>
+  <line x1="76" y1="630" x2="387" y2="630" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="76" y="658" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="14" font-weight="bold" fill="#0F172A" text-anchor="start">Xe máy • Tài xế đón trong 3 phút</text>
+  <rect x="60" y="784" width="343" height="48" rx="10" fill="#10B981"/>
+  <text x="231.5" y="814" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="16" font-weight="bold" fill="#0F172A" text-anchor="middle">Xác nhận đặt xe</text>
+  <rect x="60" y="760" width="305.8" height="20" rx="4" fill="#F1F5F9" stroke="#94A3B8" stroke-width="1"/>
+  <text x="68" y="774" font-family="'JetBrains Mono', 'Roboto Mono', Consolas, 'Courier New', monospace" font-size="10" font-weight="bold" fill="#0F172A" text-anchor="start">10% Điểm nhấn: #0F172A/#10B981 • 48px (7,04:1)</text>
+  <rect x="60" y="848" width="343" height="48" rx="10" fill="none" stroke="#64748B" stroke-width="1.5"/>
+  <text x="231.5" y="878" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="16" font-weight="bold" fill="#64748B" text-anchor="middle">Hủy chuyến</text>
+  <rect x="112" y="902" width="280.59999999999997" height="20" rx="4" fill="#F1F5F9" stroke="#94A3B8" stroke-width="1"/>
+  <text x="120" y="916" font-family="'JetBrains Mono', 'Roboto Mono', Consolas, 'Courier New', monospace" font-size="10" font-weight="bold" fill="#0F172A" text-anchor="start">Outlined #64748B • Nền trong suốt (4,54:1)</text>
+  <text x="643.5" y="130" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="bold" fill="#1E293B" text-anchor="middle">Bước 3 (+10đ): Áp dụng 60-30-10 trên Ví điện tử</text>
+  <rect x="456" y="140" width="375" height="520" rx="16" fill="#F8FAFC" stroke="#0F172A" stroke-width="2"/>
+  <text x="472" y="174" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="bold" fill="#475569" text-anchor="start">60% Nền chính: #F8FAFC</text>
+  <rect x="472" y="196" width="343" height="210" rx="14" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+  <text x="488" y="228" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="bold" fill="#0F172A" text-anchor="start">30% Thẻ hóa đơn điện: #FFFFFF</text>
+  <text x="488" y="272" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="28" font-weight="bold" fill="#0F172A" text-anchor="start">485.000đ</text>
+  <text x="488" y="302" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="normal" fill="#475569" text-anchor="start">Kỳ thanh toán tháng 11/2026 • Đúng hạn</text>
+  <rect x="488" y="320" width="255.4" height="20" rx="4" fill="#F1F5F9" stroke="#94A3B8" stroke-width="1"/>
+  <text x="496" y="334" font-family="'JetBrains Mono', 'Roboto Mono', Consolas, 'Courier New', monospace" font-size="10" font-weight="bold" fill="#0F172A" text-anchor="start">Cặp 1: #0F172A/#FFFFFF = 17,85:1 (Đạt)</text>
+  <rect x="472" y="532" width="343" height="48" rx="10" fill="#1D4ED8"/>
+  <text x="643.5" y="562" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="16" font-weight="bold" fill="#FFFFFF" text-anchor="middle">Thanh toán ngay</text>
+  <rect x="488" y="590" width="299.5" height="20" rx="4" fill="#F1F5F9" stroke="#94A3B8" stroke-width="1"/>
+  <text x="496" y="604" font-family="'JetBrains Mono', 'Roboto Mono', Consolas, 'Courier New', monospace" font-size="10" font-weight="bold" fill="#0F172A" text-anchor="start">10% Điểm nhấn: #FFFFFF/#1D4ED8 = 6,70:1 (Đạt)</text>
+  <rect x="456" y="688" width="375" height="38" rx="6" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1"/>
+  <rect x="464" y="693" width="130" height="28" rx="4" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1"/>
+  <text x="529" y="712" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="bold" fill="#0F172A" text-anchor="middle">30.600đ</text>
+  <text x="604" y="711" font-family="'JetBrains Mono', 'Roboto Mono', Consolas, 'Courier New', monospace" font-size="11" font-weight="normal" fill="#0F172A" text-anchor="start">Giá 32px: #0F172A / #FFFFFF</text>
+  <rect x="713" y="695" width="110" height="24" rx="5" fill="#DCFCE7"/>
+  <text x="768" y="711" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="11" font-weight="bold" fill="#166534" text-anchor="middle">17,85:1 (ĐẠT)</text>
+  <rect x="456" y="732" width="375" height="38" rx="6" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1"/>
+  <rect x="464" y="737" width="130" height="28" rx="4" fill="#C2410C" stroke="#94A3B8" stroke-width="1"/>
+  <text x="529" y="756" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="bold" fill="#FFFFFF" text-anchor="middle">Mưa x1.2</text>
+  <text x="604" y="755" font-family="'JetBrains Mono', 'Roboto Mono', Consolas, 'Courier New', monospace" font-size="11" font-weight="normal" fill="#0F172A" text-anchor="start">Mưa 12px: #FFFFFF / #C2410C</text>
+  <rect x="713" y="739" width="110" height="24" rx="5" fill="#DCFCE7"/>
+  <text x="768" y="755" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="11" font-weight="bold" fill="#166534" text-anchor="middle">5,18:1 (ĐẠT)</text>
+  <rect x="456" y="776" width="375" height="38" rx="6" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1"/>
+  <rect x="464" y="781" width="130" height="28" rx="4" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1"/>
+  <text x="529" y="800" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="bold" fill="#475569" text-anchor="middle">Đã gồm phụ phí</text>
+  <text x="604" y="799" font-family="'JetBrains Mono', 'Roboto Mono', Consolas, 'Courier New', monospace" font-size="11" font-weight="normal" fill="#0F172A" text-anchor="start">Ghi chú: #475569 / #FFFFFF</text>
+  <rect x="713" y="783" width="110" height="24" rx="5" fill="#DCFCE7"/>
+  <text x="768" y="799" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="11" font-weight="bold" fill="#166534" text-anchor="middle">7,58:1 (ĐẠT)</text>
+  <rect x="456" y="820" width="375" height="38" rx="6" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1"/>
+  <rect x="464" y="825" width="130" height="28" rx="4" fill="#10B981" stroke="#94A3B8" stroke-width="1"/>
+  <text x="529" y="844" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="bold" fill="#0F172A" text-anchor="middle">Xác nhận</text>
+  <text x="604" y="843" font-family="'JetBrains Mono', 'Roboto Mono', Consolas, 'Courier New', monospace" font-size="11" font-weight="normal" fill="#0F172A" text-anchor="start">Nút CTA: #0F172A / #10B981</text>
+  <rect x="713" y="827" width="110" height="24" rx="5" fill="#DCFCE7"/>
+  <text x="768" y="843" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="11" font-weight="bold" fill="#166534" text-anchor="middle">7,04:1 (ĐẠT)</text>
+  <rect x="878" y="82" width="616.5" height="26" rx="6" fill="#1E293B"/>
+  <text x="892" y="100" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="12.5" font-weight="bold" fill="#FFFFFF" text-anchor="start">Section: Report (Đo WCAG cũ/mới, Quy tắc 60-30-10 &amp; Ứng dụng thực tế)</text>
+  <rect x="878" y="112" width="658" height="844" rx="12" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.6"/>
+  <rect x="896" y="136" width="622" height="198" rx="8" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.2"/>
+  <rect x="896" y="136" width="5" height="198" rx="2" fill="#0F172A"/>
+  <text x="912" y="160" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="bold" fill="#0F172A" text-anchor="start">Bước 1: Đo 4 cặp màu hiện tại theo chuẩn WCAG AA</text>
+  <text x="912" y="181" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#1E293B" text-anchor="start">1. Giá 30.600đ (32px đậm - chữ lớn ≥ 3:1): #FACC15 / #FFFFFF =</text>
+  <text x="912" y="199" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#1E293B" text-anchor="start">   1,53:1 -&gt; TRƯỢT.</text>
+  <text x="912" y="217" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#1E293B" text-anchor="start">2. Huy hiệu Mưa x1.2 (12px - chữ thường ≥ 4,5:1): #FFFFFF / #F59E0B</text>
+  <text x="912" y="235" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#1E293B" text-anchor="start">   = 2,15:1 -&gt; TRƯỢT.</text>
+  <text x="912" y="253" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#1E293B" text-anchor="start">3. Ghi chú Đã gồm phụ phí (12px - chữ thường ≥ 4,5:1): #94A3B8 /</text>
+  <text x="912" y="271" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#1E293B" text-anchor="start">   #FFFFFF = 2,56:1 -&gt; TRƯỢT.</text>
+  <text x="912" y="289" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#1E293B" text-anchor="start">4. Nút Xác nhận đặt xe (16px - chữ thường ≥ 4,5:1): #FFFFFF /</text>
+  <text x="912" y="307" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#1E293B" text-anchor="start">   #10B981 = 2,54:1 -&gt; TRƯỢT.</text>
+  <rect x="896" y="346" width="622" height="270" rx="8" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.2"/>
+  <rect x="896" y="346" width="5" height="270" rx="2" fill="#0F172A"/>
+  <text x="912" y="370" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="bold" fill="#0F172A" text-anchor="start">Bước 2: Bốn tỷ lệ mới sau khi sửa &amp; Tỷ lệ màu 60-30-10</text>
+  <text x="912" y="391" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#1E293B" text-anchor="start">1. Giá 30.600đ (32px Bold): Chữ #0F172A trên nền thẻ #FFFFFF =</text>
+  <text x="912" y="409" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#1E293B" text-anchor="start">   17,85:1 -&gt; ĐẠT.</text>
+  <text x="912" y="427" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#1E293B" text-anchor="start">2. Huy hiệu Mưa x1.2 (12px Bold): Chữ #FFFFFF trên nền cam đậm</text>
+  <text x="912" y="445" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#1E293B" text-anchor="start">   #C2410C = 5,18:1 -&gt; ĐẠT.</text>
+  <text x="912" y="463" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#1E293B" text-anchor="start">3. Ghi chú Đã gồm phụ phí (12px Reg): Chữ #475569 trên nền thẻ</text>
+  <text x="912" y="481" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#1E293B" text-anchor="start">   #FFFFFF = 7,58:1 -&gt; ĐẠT.</text>
+  <text x="912" y="499" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#1E293B" text-anchor="start">4. Nút Xác nhận đặt xe (16px Bold): Chữ #0F172A trên nền #10B981 =</text>
+  <text x="912" y="517" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#1E293B" text-anchor="start">   7,04:1 -&gt; ĐẠT.</text>
+  <text x="912" y="535" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#1E293B" text-anchor="start">• Nút Hủy chuyến (Outlined #64748B trên nền #F8FAFC): 4,55:1 -&gt; ĐẠT,</text>
+  <text x="912" y="553" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#1E293B" text-anchor="start">   không tranh chấp thị giác.</text>
+  <text x="912" y="571" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#1E293B" text-anchor="start">• Phân bổ 60-30-10: 60% nền sáng #F8FAFC (#E2E8F0 lộ trình) | 30%</text>
+  <text x="912" y="589" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#1E293B" text-anchor="start">   thẻ cước #FFFFFF | 10% nút chính #10B981.</text>
+  <rect x="896" y="628" width="622" height="234" rx="8" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.2"/>
+  <rect x="896" y="628" width="5" height="234" rx="2" fill="#0F172A"/>
+  <text x="912" y="652" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="bold" fill="#0F172A" text-anchor="start">Bước 3 (+10 điểm): Áp dụng 60-30-10 cho màn hình Thanh toán hóa đơn Ví điện tử</text>
+  <text x="912" y="673" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#1E293B" text-anchor="start">• 3 màu 60-30-10: 60% nền màn hình #F8FAFC | 30% thẻ hóa đơn #FFFFFF |</text>
+  <text x="912" y="691" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#1E293B" text-anchor="start">   10% nút Thanh toán #1D4ED8.</text>
+  <text x="912" y="709" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#1E293B" text-anchor="start">• Đo 2 cặp chữ/nền: (1) Số tiền #0F172A / #FFFFFF = 17,85:1 (Đạt); (2)</text>
+  <text x="912" y="727" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#1E293B" text-anchor="start">   Chữ nút #FFFFFF / #1D4ED8 = 6,70:1 (Đạt).</text>
+  <text x="912" y="745" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#1E293B" text-anchor="start">• Mình đã áp dụng ở đâu (1): Chuyển màn hình Thanh toán hóa đơn điện</text>
+  <text x="912" y="763" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#1E293B" text-anchor="start">   trên ví MoMo về nền xám sáng #F8FAFC (60%) và thẻ trắng #FFFFFF</text>
+  <text x="912" y="781" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#1E293B" text-anchor="start">   (30%) thay vì phủ màu hồng/xanh toàn màn hình gây chói nắng.</text>
+  <text x="912" y="799" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#1E293B" text-anchor="start">• Mình đã áp dụng ở đâu (2): Chỉ giữ màu điểm nhấn #1D4ED8 (10%) cho</text>
+  <text x="912" y="817" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#1E293B" text-anchor="start">   đúng nút &#x27;Thanh toán ngay&#x27;, còn nút &#x27;Để sau&#x27; chuyển sang Outlined</text>
+  <text x="912" y="835" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#1E293B" text-anchor="start">   #64748B để tránh bấm nhầm.</text>
+</svg>

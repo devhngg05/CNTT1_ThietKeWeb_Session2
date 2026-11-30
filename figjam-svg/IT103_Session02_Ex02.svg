@@ -1,0 +1,131 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1560" height="990" viewBox="0 0 1560 990">
+  <defs>
+    <pattern id="dotgrid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.2" fill="#CBD5E1"/>
+    </pattern>
+    <marker id="arrow" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto">
+      <polygon points="0 0, 10 4, 0 8" fill="#EF4444"/>
+    </marker>
+  </defs>
+  <rect width="1560" height="990" fill="#F1F5F9"/>
+  <rect width="1560" height="990" fill="url(#dotgrid)"/>
+  <rect x="24" y="16" width="1512" height="56" rx="10" fill="#0F172A"/>
+  <text x="44" y="41" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="18" font-weight="bold" fill="#FFFFFF">[Tên Lớp]_IT103_Session02_Ex02</text>
+  <text x="44" y="61" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="12.5" fill="#CBD5E1">Bài 2.2: Tương phản chế độ Ban đêm (Dark Mode Contrast Adaptation)</text>
+  <rect x="24" y="82" width="599.5" height="26" rx="6" fill="#1E293B"/>
+  <text x="38" y="100" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="12.5" font-weight="bold" fill="#FFFFFF" text-anchor="start">Section: Design (Màn hình Ban đêm đã sửa &amp; Màn hình ứng dụng riêng)</text>
+  <rect x="24" y="112" width="820" height="854" rx="12" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.6"/>
+  <text x="231.5" y="130" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="bold" fill="#1E293B" text-anchor="middle">Bước 2: Chế độ Ban đêm 375×812 (#0F172A)</text>
+  <rect x="44" y="140" width="375" height="812" rx="16" fill="#0F172A" stroke="#475569" stroke-width="2"/>
+  <rect x="60.0" y="142" width="73.75" height="808" rx="0" fill="#F43F5E" fill-opacity="0.07"/>
+  <rect x="149.75" y="142" width="73.75" height="808" rx="0" fill="#F43F5E" fill-opacity="0.07"/>
+  <rect x="239.5" y="142" width="73.75" height="808" rx="0" fill="#F43F5E" fill-opacity="0.07"/>
+  <rect x="329.25" y="142" width="73.75" height="808" rx="0" fill="#F43F5E" fill-opacity="0.07"/>
+  <text x="60" y="161" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="11" font-weight="bold" fill="#E2E8F0" text-anchor="start">09:41</text>
+  <text x="403" y="161" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="10.5" font-weight="bold" fill="#E2E8F0" text-anchor="end">5G • 100%</text>
+  <text x="419" y="966" font-family="'JetBrains Mono', 'Roboto Mono', Consolas, 'Courier New', monospace" font-size="10.5" font-weight="bold" fill="#475569" text-anchor="end">375 × 812 px</text>
+  <rect x="60" y="252" width="343" height="256" rx="16" fill="#1E293B" stroke="#334155" stroke-width="1.2"/>
+  <rect x="68" y="240" width="324.7" height="20" rx="4" fill="#F1F5F9" stroke="#94A3B8" stroke-width="1"/>
+  <text x="76" y="254" font-family="'JetBrains Mono', 'Roboto Mono', Consolas, 'Courier New', monospace" font-size="10" font-weight="bold" fill="#0F172A" text-anchor="start">Thẻ giữ nguyên: #1E293B • Nền giữ nguyên: #0F172A</text>
+  <text x="76" y="300" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="24" font-weight="bold" fill="#E2E8F0" text-anchor="start">46.800đ • Cuốc 8 km</text>
+  <rect x="76" y="310" width="268.0" height="20" rx="4" fill="#F1F5F9" stroke="#94A3B8" stroke-width="1"/>
+  <text x="84" y="324" font-family="'JetBrains Mono', 'Roboto Mono', Consolas, 'Courier New', monospace" font-size="10" font-weight="bold" fill="#0F172A" text-anchor="start">Chữ chính dịu: #E2E8F0/#1E293B (11,87:1)</text>
+  <text x="76" y="360" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="16" font-weight="bold" fill="#CBD5E1" text-anchor="start">Tài xế đang đến (còn 3 phút)</text>
+  <rect x="76" y="370" width="217.6" height="20" rx="4" fill="#F1F5F9" stroke="#94A3B8" stroke-width="1"/>
+  <text x="84" y="384" font-family="'JetBrains Mono', 'Roboto Mono', Consolas, 'Courier New', monospace" font-size="10" font-weight="bold" fill="#0F172A" text-anchor="start">Đã sửa: #CBD5E1/#1E293B (9,85:1)</text>
+  <text x="76" y="422" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="14" font-weight="bold" fill="#FB923C" text-anchor="start">Phụ phí Mưa x1.2 (Cước gốc 39.000đ)</text>
+  <rect x="76" y="432" width="274.3" height="20" rx="4" fill="#F1F5F9" stroke="#94A3B8" stroke-width="1"/>
+  <text x="84" y="446" font-family="'JetBrains Mono', 'Roboto Mono', Consolas, 'Courier New', monospace" font-size="10" font-weight="bold" fill="#0F172A" text-anchor="start">Đã sửa cam sáng: #FB923C/#1E293B (6,46:1)</text>
+  <text x="231.5" y="544" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="15" font-weight="bold" fill="#60A5FA" text-anchor="middle">Xem chi tiết bảng cước →</text>
+  <rect x="106" y="556" width="280.59999999999997" height="20" rx="4" fill="#F1F5F9" stroke="#94A3B8" stroke-width="1"/>
+  <text x="114" y="570" font-family="'JetBrains Mono', 'Roboto Mono', Consolas, 'Courier New', monospace" font-size="10" font-weight="bold" fill="#0F172A" text-anchor="start">Đã sửa xanh sáng: #60A5FA/#0F172A (7,02:1)</text>
+  <rect x="60" y="828" width="343" height="48" rx="10" fill="#10B981"/>
+  <text x="231.5" y="858" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="16" font-weight="bold" fill="#0F172A" text-anchor="middle">Xác nhận</text>
+  <rect x="98" y="804" width="242.79999999999998" height="20" rx="4" fill="#F1F5F9" stroke="#94A3B8" stroke-width="1"/>
+  <text x="106" y="818" font-family="'JetBrains Mono', 'Roboto Mono', Consolas, 'Courier New', monospace" font-size="10" font-weight="bold" fill="#0F172A" text-anchor="start">Giữ nguyên: #0F172A/#10B981 (7,04:1)</text>
+  <text x="635" y="130" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="bold" fill="#1E293B" text-anchor="middle">Bước 4: Chuyển chế độ tối trên App Ngân hàng</text>
+  <rect x="450" y="140" width="370" height="440" rx="16" fill="#0F172A" stroke="#334155" stroke-width="2"/>
+  <rect x="466" y="188" width="338" height="260" rx="14" fill="#1E293B" stroke="#475569" stroke-width="1"/>
+  <text x="482" y="228" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="20" font-weight="bold" fill="#E2E8F0" text-anchor="start">-250.000đ • Chuyển khoản</text>
+  <rect x="482" y="240" width="255.4" height="20" rx="4" fill="#F1F5F9" stroke="#94A3B8" stroke-width="1"/>
+  <text x="490" y="254" font-family="'JetBrains Mono', 'Roboto Mono', Consolas, 'Courier New', monospace" font-size="10" font-weight="bold" fill="#0F172A" text-anchor="start">Cặp 1: #E2E8F0/#1E293B = 11,87:1 (Đạt)</text>
+  <text x="482" y="296" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="15" font-weight="bold" fill="#93C5FD" text-anchor="start">Tải biên lai PDF</text>
+  <rect x="482" y="308" width="274.3" height="20" rx="4" fill="#F1F5F9" stroke="#94A3B8" stroke-width="1"/>
+  <text x="490" y="322" font-family="'JetBrains Mono', 'Roboto Mono', Consolas, 'Courier New', monospace" font-size="10" font-weight="bold" fill="#0F172A" text-anchor="start">Cặp 2 sửa: #93C5FD/#1E293B = 8,11:1 (Đạt)</text>
+  <text x="482" y="364" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="14" font-weight="bold" fill="#FCD34D" text-anchor="start">Đang chờ đối soát liên ngân hàng</text>
+  <rect x="482" y="376" width="280.59999999999997" height="20" rx="4" fill="#F1F5F9" stroke="#94A3B8" stroke-width="1"/>
+  <text x="490" y="390" font-family="'JetBrains Mono', 'Roboto Mono', Consolas, 'Courier New', monospace" font-size="10" font-weight="bold" fill="#0F172A" text-anchor="start">Cặp 3 sửa: #FCD34D/#1E293B = 10,15:1 (Đạt)</text>
+  <rect x="450" y="604" width="370" height="38" rx="6" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1"/>
+  <rect x="458" y="609" width="130" height="28" rx="4" fill="#1E293B" stroke="#94A3B8" stroke-width="1"/>
+  <text x="523" y="628" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="bold" fill="#E2E8F0" text-anchor="middle">46.800đ</text>
+  <text x="598" y="627" font-family="'JetBrains Mono', 'Roboto Mono', Consolas, 'Courier New', monospace" font-size="11" font-weight="normal" fill="#0F172A" text-anchor="start">Chữ chính: #E2E8F0 / #1E293B</text>
+  <rect x="702" y="611" width="110" height="24" rx="5" fill="#DCFCE7"/>
+  <text x="757" y="627" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="11" font-weight="bold" fill="#166534" text-anchor="middle">11,87:1 (ĐẠT)</text>
+  <rect x="450" y="648" width="370" height="38" rx="6" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1"/>
+  <rect x="458" y="653" width="130" height="28" rx="4" fill="#1E293B" stroke="#94A3B8" stroke-width="1"/>
+  <text x="523" y="672" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="bold" fill="#CBD5E1" text-anchor="middle">Tài xế đến</text>
+  <text x="598" y="671" font-family="'JetBrains Mono', 'Roboto Mono', Consolas, 'Courier New', monospace" font-size="11" font-weight="normal" fill="#0F172A" text-anchor="start">Chữ phụ: #CBD5E1 / #1E293B</text>
+  <rect x="702" y="655" width="110" height="24" rx="5" fill="#DCFCE7"/>
+  <text x="757" y="671" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="11" font-weight="bold" fill="#166534" text-anchor="middle">9,85:1 (ĐẠT)</text>
+  <rect x="450" y="692" width="370" height="38" rx="6" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1"/>
+  <rect x="458" y="697" width="130" height="28" rx="4" fill="#1E293B" stroke="#94A3B8" stroke-width="1"/>
+  <text x="523" y="716" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="bold" fill="#FB923C" text-anchor="middle">Mưa x1.2</text>
+  <text x="598" y="715" font-family="'JetBrains Mono', 'Roboto Mono', Consolas, 'Courier New', monospace" font-size="11" font-weight="normal" fill="#0F172A" text-anchor="start">Mưa x1.2: #FB923C / #1E293B</text>
+  <rect x="702" y="699" width="110" height="24" rx="5" fill="#DCFCE7"/>
+  <text x="757" y="715" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="11" font-weight="bold" fill="#166534" text-anchor="middle">6,46:1 (ĐẠT)</text>
+  <rect x="450" y="736" width="370" height="38" rx="6" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1"/>
+  <rect x="458" y="741" width="130" height="28" rx="4" fill="#0F172A" stroke="#94A3B8" stroke-width="1"/>
+  <text x="523" y="760" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="bold" fill="#60A5FA" text-anchor="middle">Xem chi tiết</text>
+  <text x="598" y="759" font-family="'JetBrains Mono', 'Roboto Mono', Consolas, 'Courier New', monospace" font-size="11" font-weight="normal" fill="#0F172A" text-anchor="start">Liên kết: #60A5FA / #0F172A</text>
+  <rect x="702" y="743" width="110" height="24" rx="5" fill="#DCFCE7"/>
+  <text x="757" y="759" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="11" font-weight="bold" fill="#166534" text-anchor="middle">7,02:1 (ĐẠT)</text>
+  <rect x="450" y="780" width="370" height="38" rx="6" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1"/>
+  <rect x="458" y="785" width="130" height="28" rx="4" fill="#10B981" stroke="#94A3B8" stroke-width="1"/>
+  <text x="523" y="804" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="bold" fill="#0F172A" text-anchor="middle">Xác nhận</text>
+  <text x="598" y="803" font-family="'JetBrains Mono', 'Roboto Mono', Consolas, 'Courier New', monospace" font-size="11" font-weight="normal" fill="#0F172A" text-anchor="start">Nút CTA: #0F172A / #10B981</text>
+  <rect x="702" y="787" width="110" height="24" rx="5" fill="#DCFCE7"/>
+  <text x="757" y="803" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="11" font-weight="bold" fill="#166534" text-anchor="middle">7,04:1 (ĐẠT)</text>
+  <rect x="868" y="82" width="650.5" height="26" rx="6" fill="#1E293B"/>
+  <text x="882" y="100" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="12.5" font-weight="bold" fill="#FFFFFF" text-anchor="start">Section: Report (Bảng đo 5 cặp, Sửa độ sáng, Giải thích 2 câu &amp; Ứng dụng)</text>
+  <rect x="868" y="112" width="668" height="854" rx="12" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.6"/>
+  <rect x="886" y="136" width="632" height="144" rx="8" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.2"/>
+  <rect x="886" y="136" width="5" height="144" rx="2" fill="#0F172A"/>
+  <text x="902" y="160" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="bold" fill="#0F172A" text-anchor="start">Bước 1: Đo 5 cặp màu hiện tại ở chế độ ban đêm (Ngưỡng ≥ 4,50:1)</text>
+  <text x="902" y="181" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#1E293B" text-anchor="start">1. Chữ chính trên thẻ (#F8FAFC / #1E293B): 13,98:1 -&gt; ĐẠT.</text>
+  <text x="902" y="199" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#1E293B" text-anchor="start">2. Chữ phụ &#x27;Tài xế đang đến&#x27; (#64748B / #1E293B): 3,07:1 -&gt; TRƯỢT.</text>
+  <text x="902" y="217" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#1E293B" text-anchor="start">3. Dòng phụ phí &#x27;Mưa x1.2&#x27; (#C2410C / #1E293B): 2,82:1 -&gt; TRƯỢT.</text>
+  <text x="902" y="235" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#1E293B" text-anchor="start">4. Liên kết &#x27;Xem chi tiết&#x27; (#2563EB / #0F172A): 3,45:1 -&gt; TRƯỢT.</text>
+  <text x="902" y="253" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#1E293B" text-anchor="start">5. Chữ nút &#x27;Xác nhận&#x27; (#0F172A / #10B981): 7,04:1 -&gt; ĐẠT.</text>
+  <rect x="886" y="292" width="632" height="198" rx="8" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.2"/>
+  <rect x="886" y="292" width="5" height="198" rx="2" fill="#0F172A"/>
+  <text x="902" y="316" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="bold" fill="#0F172A" text-anchor="start">Bước 2: Tăng độ sáng sửa 3 cặp trượt (Giữ nguyên sắc độ &amp; 3 màu nền)</text>
+  <text x="902" y="337" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#1E293B" text-anchor="start">• Chữ phụ &#x27;Tài xế đang đến&#x27;: #64748B -&gt; #CBD5E1 trên #1E293B = 9,85:1</text>
+  <text x="902" y="355" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#1E293B" text-anchor="start">   (Đạt ≥ 4,5:1).</text>
+  <text x="902" y="373" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#1E293B" text-anchor="start">• Phụ phí &#x27;Mưa x1.2&#x27; (giữ sắc cam): #C2410C -&gt; #FB923C trên #1E293B =</text>
+  <text x="902" y="391" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#1E293B" text-anchor="start">   6,46:1 (Đạt ≥ 4,5:1).</text>
+  <text x="902" y="409" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#1E293B" text-anchor="start">• Liên kết &#x27;Xem chi tiết&#x27; (giữ sắc xanh dương): #2563EB -&gt; #60A5FA</text>
+  <text x="902" y="427" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#1E293B" text-anchor="start">   trên #0F172A = 7,02:1 (Đạt ≥ 4,5:1).</text>
+  <text x="902" y="445" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#1E293B" text-anchor="start">• Tinh chỉnh chữ diện tích lớn: dùng trắng dịu #E2E8F0 trên #1E293B =</text>
+  <text x="902" y="463" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#1E293B" text-anchor="start">   11,87:1 để không gây lóa mắt ca đêm.</text>
+  <rect x="886" y="502" width="632" height="162" rx="8" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.2"/>
+  <rect x="886" y="502" width="5" height="162" rx="2" fill="#0F172A"/>
+  <text x="902" y="526" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="bold" fill="#0F172A" text-anchor="start">Bước 3: Giải thích vì sao đổi nền sáng sang tối phải đo lại (Đúng 2 câu)</text>
+  <text x="902" y="547" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#1E293B" text-anchor="start">1. Những màu chữ đậm đạt tương phản tốt trên nền trắng ban ngày (như</text>
+  <text x="902" y="565" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#1E293B" text-anchor="start">   cam đậm #C2410C hay xanh đậm #2563EB) vốn có độ chói thấp nên khi đặt</text>
+  <text x="902" y="583" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#1E293B" text-anchor="start">   sang nền tối sẽ bị chìm nghỉm và rớt xuống dưới ngưỡng 4,5:1.</text>
+  <text x="902" y="601" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#1E293B" text-anchor="start">2. Mắt người dễ bị đánh lừa bởi độ sáng màn hình trong phòng làm việc</text>
+  <text x="902" y="619" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#1E293B" text-anchor="start">   và hiện tượng mỏi thị giác của từng cá nhân, nên bắt buộc phải đo bằng</text>
+  <text x="902" y="637" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#1E293B" text-anchor="start">   công thức WCAG để đảm bảo mọi tài xế ca khuya đều đọc rõ.</text>
+  <rect x="886" y="676" width="632" height="216" rx="8" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.2"/>
+  <rect x="886" y="676" width="5" height="216" rx="2" fill="#0F172A"/>
+  <text x="902" y="700" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="bold" fill="#0F172A" text-anchor="start">Bước 4: Thử với ứng dụng Ngân hàng &amp; 2 dòng &#x27;Mình đã áp dụng ở đâu&#x27;</text>
+  <text x="902" y="721" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#1E293B" text-anchor="start">• Ban ngày trên #FFFFFF: #0F172A (17,85:1 Đạt), Link #1D4ED8 (6,70:1</text>
+  <text x="902" y="739" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#1E293B" text-anchor="start">   Đạt), Nhãn chờ #B45309 (5,02:1 Đạt).</text>
+  <text x="902" y="757" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#1E293B" text-anchor="start">• Đổi sang thẻ tối #1E293B: #1D4ED8 rớt còn 2,18:1 (Trượt) -&gt; sửa thành</text>
+  <text x="902" y="775" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#1E293B" text-anchor="start">   #93C5FD (8,11:1 Đạt); #B45309 rớt còn 2,91:1 (Trượt) -&gt; sửa thành</text>
+  <text x="902" y="793" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#1E293B" text-anchor="start">   #FCD34D (10,15:1 Đạt).</text>
+  <text x="902" y="811" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#1E293B" text-anchor="start">• Mình đã áp dụng ở đâu (1): Tăng độ sáng link &#x27;Tải biên lai PDF&#x27; từ</text>
+  <text x="902" y="829" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#1E293B" text-anchor="start">   #1D4ED8 lên #93C5FD khi bật Dark Mode trên app ngân hàng số.</text>
+  <text x="902" y="847" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#1E293B" text-anchor="start">• Mình đã áp dụng ở đâu (2): Đổi chữ trắng gắt #FFFFFF sang xám sáng dịu</text>
+  <text x="902" y="865" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#1E293B" text-anchor="start">   #E2E8F0 cho lịch sử biến động số dư xem ban đêm.</text>
+</svg>
